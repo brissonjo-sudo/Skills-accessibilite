@@ -6,7 +6,7 @@ Page de référence unique : pour chaque skill, sa version courante, son fichier
 > Source de vérité de l'**historique d'itération** : `docs/bilan_ecosysteme_skills_accessibilite.md`.
 > En cas de divergence, le `SKILL.md` prime sur cet index.
 
-Dernière mise à jour : 2026-12-24. Dernière release : 1.19.1. Les versions ci-dessous sont celles de la branche `main` ; elles ne sont pas toutes publiées (voir le tableau du `README.md`).
+Dernière mise à jour : 2026-12-24. Dernière release : 1.20.0. Les versions ci-dessous sont celles de la branche `main` ; elles ne sont pas toutes publiées (voir le tableau du `README.md`).
 
 ---
 
@@ -19,7 +19,7 @@ Dernière mise à jour : 2026-12-24. Dernière release : 1.19.1. Les versions ci
 | accessibilite-dys | V3.1 | `skills/accessibilite-dys/SKILL.md` | production | `eval/promptfooconfig_dys.yaml` (8 cas) |
 | accessibilite-tsa | V4.1 | `skills/accessibilite-tsa/SKILL.md` | production | `eval/promptfooconfig_tsa.yaml` (11 cas) |
 | accessibilite-haute-densite-cognitive | V3.2 | `skills/accessibilite-haute-densite-cognitive/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig.yaml` (9 cas) |
-| accessibilite-douleur-chronique-fatigue-cognitive | V4.0 | `skills/accessibilite-douleur-chronique-fatigue-cognitive/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_fatigue.yaml` (9 cas) |
+| accessibilite-douleur-chronique-fatigue-cognitive | V4.0 | `skills/accessibilite-douleur-chronique-fatigue-cognitive/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_fatigue.yaml` (12 cas) |
 | accessibilite-visuelle | V2.0 | `skills/accessibilite-visuelle/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_visuel.yaml` (8 cas) |
 
 ---

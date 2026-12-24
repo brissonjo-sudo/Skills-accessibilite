@@ -11,12 +11,12 @@
       "source": {
         "source": "github",
         "repo": "brissonjo-sudo/Skills-accessibilite",
-        "ref": "1.19.2",
-        "sha": "11c008140842094492cb5b886fe21a463dc5a9ae"
+        "ref": "1.19.3",
+        "sha": "05a6f126b628a07623e14574102fffb283cb46ba"
       },
       "displayName": "Skills accessibilité et psychologie",
-      "description": "TDAH, DYS, TSA, haute densité cognitive, fatigue cognitive, déficience visuelle et psychologie rigoureuse. Skills de la version publiée 1.19.1.",
-      "version": "1.19.2",
+      "description": "TDAH, DYS, TSA, haute densité cognitive, fatigue cognitive, déficience visuelle et psychologie rigoureuse. Version publiée.",
+      "version": "1.19.3",
       "license": "MIT",
       "repository": "https://github.com/brissonjo-sudo/Skills-accessibilite"
     }

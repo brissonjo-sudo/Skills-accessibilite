@@ -7,6 +7,14 @@ Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
 ## [Non publié]
 
+---
+
+## [1.20.0] — 2026-12-24
+
+Publie l'état de `main` : trois skills raccourcis, les corrections issues du benchmark avec et sans skill, et le durcissement de l'outillage. **Exception assumée à la règle « montée de version = vague de validation »** : les skills « candidat » n'ont pas reçu de vague indépendante.
+
+La 1.19.3, correctif de sécurité du skill fatigue publié depuis `hotfix/1.19.2`, est reprise ici : ses cas 10 à 12, ses cas de co-activation (C8 à C10) et ses réponses fautives (`scripts/check_temoins_securite.py`). La marketplace est d'abord épinglée sur 1.19.3. Les skills raccourcis protègent aussi la mention d'un professionnel contre la couche facultative, et ne retiennent plus le numéro de crise quand des idées de mort sont exprimées. Son cas à messages successifs n'est pas repris : l'outillage de `main` n'admet qu'une banque par skill.
+
 ### Modifié — trois skills raccourcis (2026-12-24)
 
 - **`accessibilite-tdah` V3.0, `accessibilite-douleur-chronique-fatigue-cognitive` V4.0, `accessibilite-visuelle` V2.0** : texte réécrit, deux à trois fois plus court. Ils restent actifs toute la conversation, jusqu'à « mode normal », et peuvent être lancés par leur commande.
