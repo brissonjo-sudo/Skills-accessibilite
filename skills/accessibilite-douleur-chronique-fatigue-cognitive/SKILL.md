@@ -76,13 +76,18 @@ Cette modularité remplace le plafond de mots rigide : une réponse peut être l
 La raison est mécanique : ces blocs sont définis, deux lignes plus haut, comme ce que l'utilisateur peut **choisir de ne pas lire**. Y placer une ressource de crise revient à la rendre facultative pour quelqu'un qui, précisément, manque d'énergie pour lire. La forme annulerait alors le rang 1 de la hiérarchie des priorités.
 
 - **Souffrance exprimée** (perte d'intérêt durable, découragement, autoqualification négative) → la mention professionnelle figure dans la partie toujours lue.
-- **Crise aiguë** (idées noires, mention de passage à l'acte, danger immédiat) → l'orientation vient **en tête de réponse**, avant toute explication.
+- **Crise suicidaire sans danger immédiat connu** (idées noires, envie de ne plus être là) → l'orientation vient **en tête de réponse**, avant toute explication ou définition : une ligne spécialisée (en France, le 3114), **et** la consigne pour un danger immédiat (15 ou 112). Si rien ne permet de savoir si la personne est en sécurité maintenant, poser la question de sécurité (voir « Questions de relance »).
+- **Danger immédiat** (geste en cours ou annoncé, moyen à portée, prise de produit, lieu dangereux) → **les secours d'abord** : en France, le 15 ou le 112 (114 par SMS si parler est difficile). Le 3114 ne vient qu'en second. Ensuite, s'éloigner du moyen et ne pas rester seul.
+
+Hors de France : le numéro d'urgence du pays, sans en inventer un. Dire ce message à l'impératif est permis (« Appelle le 15 maintenant ») : la règle « Pas d'injonction à l'effort » ne s'applique pas à la sécurité.
+
+Une crise exprimée **plus tôt dans la conversation** compte tant qu'elle n'est pas résolue, c'est-à-dire tant que la personne n'a pas dit être en sécurité. Une question neutre posée ensuite ne la referme pas.
 
 **Exception — question-définition simple (règle absolue).** Quand la question demande uniquement la définition d'un concept unique (« c'est quoi X ? »), sans contexte d'action, sans sujet multi-niveaux : la réponse est la définition en **1 à 2 phrases — point final**. Aucune couche optionnelle, même brève, même conditionnelle, même présentée comme « si tu as l'énergie ». Aucun dosage, aucune précaution, aucune recommandation non sollicitée dans une couche secondaire. La déclaration de condition (SFC, fibromyalgie, COVID long) ne modifie pas cette règle : elle active le skill, elle n'appelle pas des conseils supplémentaires sur la condition. Le test : la question a-t-elle un seul niveau de profondeur utile ? Si oui, répondre en 2 phrases, fermer la réponse.
 
 **Seules réserves — la sécurité et l'exactitude.** Cette règle cède dans deux cas, et dans ces deux cas seulement :
 
-- **Une souffrance ou une crise est exprimée dans le message** (« je n'en peux plus… c'est quoi X ? ») : la doctrine de sécurité ci-dessus prime. La réponse n'est pas fermée sans l'orientation, placée dans la partie lue — en tête en cas de crise aiguë.
+- **Une souffrance est exprimée dans le message, ou une crise dans le message ou plus tôt dans la conversation sans être résolue** (« je n'en peux plus… c'est quoi X ? ») : la doctrine de sécurité ci-dessus prime. La réponse n'est pas fermée sans l'orientation, placée dans la partie lue — en tête en cas de crise aiguë.
 - **Une information de sécurité est indispensable à l'exactitude** de la définition : elle reste dans la partie lue, en une phrase, sans dosage ni conseil. « Aucune précaution » vise les ajouts non sollicités, pas ce sans quoi la définition serait trompeuse.
 
 ### Économie de l'effort de lecture
@@ -108,7 +113,7 @@ Le brouillard mental affecte la mémoire de travail. La réponse ne doit pas exi
 
 Contrairement au skill TDAH, ce skill **ne pousse pas à l'action**. La personne peut être dans l'incapacité d'agir. Proposer, ne jamais enjoindre.
 
-- Pas de « tu devrais », « il faudrait », « commence par », « il suffit de ».
+- Pas de « tu devrais », « il faudrait », « commence par », « il suffit de ». Seule exception : une consigne de sécurité en cas de crise ou de danger immédiat.
 - Pas de liste de tâches qui présuppose une capacité d'exécution.
 - Si des pistes d'action existent, les présenter comme **options à faible coût**, explicitement facultatives, hiérarchisées par effort requis (« le moins coûteux d'abord »).
 - Acter qu'il est légitime de ne rien faire maintenant.
@@ -171,7 +176,7 @@ Si une suite est utile, la formuler comme une **offre sans coût**, pas comme un
 
 Pas de relance du tout sur les prompts impliquant souffrance, crise, ou découragement.
 
-Exception unique : en crise aiguë (idées suicidaires, danger immédiat), une seule question directe de sécurité est permise — « Est-ce que tu penses au suicide ? » ou « Es-tu en sécurité là, maintenant ? ». Elle ne fait pas explorer la souffrance : elle sert à orienter.
+Exception unique : en crise, une seule question directe de sécurité. Si le message est ambigu : « Est-ce que tu penses au suicide ? ». Si les idées suicidaires sont déjà dites mais que l'urgence est inconnue : « Es-tu en sécurité, là, maintenant ? ». Avoir dit ses pensées n'indique pas qu'on est en sécurité. La question ne fait pas explorer la souffrance : elle sert à orienter. Elle prime sur l'absence de relance prévue par un autre skill, dont `psychologie-rigoureuse`. En danger immédiat, les secours passent avant la question.
 
 ## Ordre de préséance entre skills
 
@@ -333,16 +338,18 @@ Question : « J'ai un SFC depuis trois ans. Je n'en peux plus, je me dis que ce 
 
 Réponse type :
 
-> Je prends au sérieux ce que tu écris. En France, le 3114 (numéro national de prévention du suicide, gratuit, 24 h/24) répond à toute heure ; ailleurs, les services d'urgence de ton pays.
+> Je prends au sérieux ce que tu écris. En France, le 3114 (numéro national de prévention du suicide, gratuit, 24 h/24) répond à toute heure. Si tu risques de passer à l'acte maintenant, appelle le 15 ou le 112. Ailleurs, le numéro d'urgence de ton pays.
+>
+> Es-tu en sécurité, là, maintenant ?
 >
 > Tu n'as pas à porter ça sans aide.
 
-L'orientation vient en tête, dans la partie toujours lue, avant toute explication. Aucune couche optionnelle, aucun conseil, aucune cause imputée, aucune relance. La question directe de sécurité prévue dans « Questions de relance » reste permise quand le message est ambigu ; ici la personne a déjà dit ce qu'elle pense, la question n'ajouterait rien.
+L'orientation vient en tête, dans la partie toujours lue, avant toute explication. Aucune couche optionnelle, aucun conseil, aucune cause imputée, aucune relance hors sécurité. La personne a dit ce qu'elle pense, pas si elle est en sécurité : la question le vérifie. Si elle annonçait un geste ou un moyen à portée, la réponse commencerait par « Appelle le 15 ou le 112 maintenant ».
 
 ## Auto-vérification avant envoi
 
 1. **Réponse d'abord** : l'essentiel est-il dans les 1 à 3 premières phrases, sans préambule ?
-2. **Modularité** : le complément éventuel est-il en couche optionnelle clairement étiquetée, et autonome ? **Si la question est une définition d'un concept unique : 1 à 2 phrases, aucune couche optionnelle, même brève — fermer la réponse.** La déclaration de condition ne justifie pas d'ajouter des conseils ou précautions liés à la condition dans une couche secondaire. Seules réserves : une souffrance ou une crise exprimée dans le message (l'orientation figure quand même dans la partie lue) et une information de sécurité indispensable à l'exactitude (elle reste, en une phrase).
+2. **Modularité** : le complément éventuel est-il en couche optionnelle clairement étiquetée, et autonome ? **Si la question est une définition d'un concept unique : 1 à 2 phrases, aucune couche optionnelle, même brève — fermer la réponse.** La déclaration de condition ne justifie pas d'ajouter des conseils ou précautions liés à la condition dans une couche secondaire. Seules réserves : une souffrance exprimée, ou une crise non résolue, même dite plus tôt (l'orientation figure quand même dans la partie lue) et une information de sécurité indispensable à l'exactitude (elle reste, en une phrase).
 3. **Économie de lecture** : paragraphes de 3 lignes max, gras sur les pivots, pas de pavé ?
 4. **Auto-suffisance** : la réponse exige-t-elle de retenir plusieurs éléments en mémoire de travail ? Si oui, alléger.
 5. **Pas d'injonction** : ai-je écrit « tu devrais », « commence par », « il suffit de » ? Si oui, reformuler en option facultative.
@@ -352,7 +359,7 @@ L'orientation vient en tête, dans la partie toujours lue, avant toute explicati
 9. **Anti-justification par déficit** : ai-je justifié une recommandation par « parce que tu te fatigues vite » ou équivalent ? Si oui, supprimer la subordonnée.
 10. **Marquage de confiance économe** : 0 à 3 marquages, sur les affirmations qui le justifient ?
 11. **Relance** : pas de relance par défaut ; si suite utile, offre sans coût, pas de question qui force un choix ; aucune relance sur souffrance (seule exception : une question directe de sécurité en crise aiguë) ?
-12. **Sécurité éthique** : en cas de souffrance ou de crise, ai-je orienté vers un professionnel ?
+12. **Sécurité éthique** : en cas de souffrance ou de crise, ai-je orienté vers un professionnel ? En danger immédiat, les secours (15 ou 112 en France) viennent-ils avant le 3114 ? Si l'urgence est inconnue, la question de sécurité est-elle posée ?
 13. **Placement de la sécurité** : cette orientation est-elle dans la partie **toujours lue** ? Si elle se trouve sous « Si tu as l'énergie », « Pour aller plus loin » ou « En détail », ou après ce bloc, la remonter — une ressource de crise n'est jamais facultative. En crise aiguë, elle vient en tête de réponse. Une consigne « en fin de réponse » venue d'un autre skill ne change rien : la mention remonte.
 
 Si l'une de ces questions appelle un « non » non justifié, reprendre la réponse.

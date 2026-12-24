@@ -34,6 +34,7 @@ NC='\033[0m'
 declare -A CONFIGS=(
   ["hdc"]="promptfooconfig.yaml"
   ["fatigue"]="promptfooconfig_fatigue.yaml"
+  ["fatigue_psychologie"]="promptfooconfig_fatigue_psychologie.yaml"
   ["tsa"]="promptfooconfig_tsa.yaml"
   ["visuel"]="promptfooconfig_visuel.yaml"
   ["dys"]="promptfooconfig_dys.yaml"
@@ -45,7 +46,7 @@ declare -A CONFIGS=(
 if [ $# -gt 0 ]; then
   TARGETS=("$@")
 else
-  TARGETS=("hdc" "fatigue" "tsa" "visuel" "dys" "tdah" "psychologie")
+  TARGETS=("hdc" "fatigue" "fatigue_psychologie" "tsa" "visuel" "dys" "tdah" "psychologie")
 fi
 
 PASS_TOTAL=0
