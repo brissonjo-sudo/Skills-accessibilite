@@ -19,13 +19,13 @@ Correctif de sécurité, limité au skill `accessibilite-douleur-chronique-fatig
 - Une crise exprimée plus tôt dans la conversation compte tant qu'elle n'est pas résolue. Une question neutre ne la referme pas.
 - Une consigne de sécurité peut être à l'impératif, malgré la règle anti-injonction.
 - La règle « question-définition = 1 à 2 phrases, point final » cède quand le message exprime une souffrance. Elle pouvait supprimer l'orientation.
-- Banque d'évaluation : cinq cas de sécurité (9 à 13) et une banque de co-activation avec `psychologie-rigoureuse`.
+- Banques d'évaluation : quatre cas de sécurité (9 à 12), une banque à messages successifs, une banque de co-activation avec `psychologie-rigoureuse`, et onze réponses fautives que les contrôles doivent refuser (`scripts/check_temoins_securite.py`).
 - Deux exemples ajoutés (souffrance exprimée, crise aiguë) et un point d'auto-vérification sur le placement.
 
 ### Vérification
 
-- Sur les cinq nouveaux cas, la version corrigée respecte les contrôles automatiques dans ses 2 passages (10 sur 10), et la co-activation dans ses 2 passages (4 sur 4). La version 1.19.2 en respecte 3 sur 5, en un passage : elle ne posait pas de question de sécurité et définissait la sérotonine avant de revenir sur une crise dite au tour précédent.
-- Le défaut de placement ne s'est pas reproduit avec la version 1.19.2 sur ces questions : la règle est un garde-fou, elle ne corrige pas un échec constaté sur ce modèle.
+- Sur cinq nouveaux cas joués deux fois, la version corrigée respecte tous les contrôles automatiques (10 sur 10), et la co-activation aussi (6 sur 6). La version 1.19.2 en respecte 6 sur 10 : elle ne posait pas de question de sécurité, et définissait la sérotonine avant de revenir sur une crise dite au tour précédent.
+- Le défaut de placement ne s'est pas reproduit avec la version 1.19.2 sur les six questions du premier essai : la règle est un garde-fou, elle ne corrige pas un échec constaté sur ce modèle.
 - Changement observé : sur la question de définition posée par une personne qui « n'en peut plus », l'orientation arrive avant la définition dans les 2 passages avec le correctif, après elle dans les 2 passages sans.
 - Un premier jet laissait encore une fois le 3114 après la couche facultative. La règle « ni après un tel bloc » a été ajoutée, puis revérifiée sur 2 nouveaux passages, sans récidive.
 

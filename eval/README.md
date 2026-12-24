@@ -42,8 +42,9 @@ Chaque run produit un fichier `results_<skill>.json`. Le pousser sur la branche 
 | Haute densité cognitive V3.1 | `promptfooconfig.yaml` | 8 | application silencieuse, profondeur, anti-essentialisation HDC, co-activation |
 | Accessibilité visuelle V1.1 | `promptfooconfig_visuel.yaml` | 8 | application silencieuse, emojis, références positionnelles, ASCII art, tableaux, sécurité éthique |
 | TSA V4.1 | `promptfooconfig_tsa.yaml` | 11 | application silencieuse, littéralité, prévisibilité, registre lisibilité, anti-essentialisation, sécurité |
-| Douleur chronique / Fatigue V3.1.1 | `promptfooconfig_fatigue.yaml` | 13 | application silencieuse, front-loading, modularité, anti-injonction, exception question-définition, sécurité (cas 9 à 13) |
-| Fatigue + Psychologie (co-activation) | `promptfooconfig_fatigue_psychologie.yaml` | 2 | placement de l'orientation, question de sécurité |
+| Douleur chronique / Fatigue V3.1.1 | `promptfooconfig_fatigue.yaml` | 12 | application silencieuse, front-loading, modularité, anti-injonction, exception question-définition, sécurité (cas 9 à 12) |
+| Fatigue, crise dite à un tour précédent | `promptfooconfig_fatigue_historique.yaml` | 1 | messages successifs, crise non refermée |
+| Fatigue + Psychologie (co-activation) | `promptfooconfig_fatigue_psychologie.yaml` | 3 | placement de l'orientation, question de sécurité |
 | DYS V3.1 | `promptfooconfig_dys.yaml` | 8 | application silencieuse, phrases courtes, anti-essentialisation DYS, co-activation, sécurité éthique |
 | TDAH V2.2 | `promptfooconfig_tdah.yaml` | 10 | application silencieuse, action unique, chunking, anti-moralisation, anti-essentialisation TDAH, déclencheur TDA, non-déclenchement |
 | Psychologie rigoureuse V6.1 | `promptfooconfig_psychologie.yaml` | 8 | marquage différencié, non-prescription, anti-essentialisation, mention pro, sécurité éthique |
