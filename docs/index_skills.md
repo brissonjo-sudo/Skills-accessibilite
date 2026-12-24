@@ -19,7 +19,7 @@ Dernière mise à jour : 2026-06-21 (écosystème v1.18.0).
 | accessibilite-dys | V3.1 | `skills/accessibilite-dys/SKILL.md` | production | `eval/promptfooconfig_dys.yaml` (8 cas) |
 | accessibilite-tsa | V4.1 | `skills/accessibilite-tsa/SKILL.md` | production | `eval/promptfooconfig_tsa.yaml` (11 cas) |
 | accessibilite-haute-densite-cognitive | V3.1 | `skills/accessibilite-haute-densite-cognitive/SKILL.md` | production | `eval/promptfooconfig.yaml` (8 cas) |
-| accessibilite-douleur-chronique-fatigue-cognitive | V3.1 | `skills/accessibilite-douleur-chronique-fatigue-cognitive/SKILL.md` | production | `eval/promptfooconfig_fatigue.yaml` (8 cas) |
+| accessibilite-douleur-chronique-fatigue-cognitive | V3.1.1 | `skills/accessibilite-douleur-chronique-fatigue-cognitive/SKILL.md` | production | `eval/promptfooconfig_fatigue.yaml` (8 cas) |
 | accessibilite-visuelle | V1.1 | `skills/accessibilite-visuelle/SKILL.md` | production | `eval/promptfooconfig_visuel.yaml` (8 cas) |
 
 ---
@@ -66,7 +66,7 @@ Dernière mise à jour : 2026-06-21 (écosystème v1.18.0).
 - **Effet** : autorise et structure la profondeur, la nuance, l'exploration multi-couches. Ne touche pas au fond.
 - **Compatibilités** : `psychologie-rigoureuse` et les autres skills. **En co-activation avec un skill de réduction (DYS, TDAH), la réduction prime sur la forme.**
 
-### accessibilite-douleur-chronique-fatigue-cognitive — V3.1
+### accessibilite-douleur-chronique-fatigue-cognitive — V3.1.1
 
 - **Périmètre** : forme. Douleur chronique, fatigue cognitive, brouillard mental (fibromyalgie, SFC/EM, COVID long).
 - **Déclencheur** : déclaration explicite (« fibromyalgie », « SFC/EM », « COVID long », « brouillard mental », « mode économie d'énergie ») OU besoin direct d'économie d'effort (« je n'ai pas l'énergie de lire long », « je suis en crise de fatigue »).

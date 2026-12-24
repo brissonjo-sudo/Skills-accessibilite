@@ -5,6 +5,27 @@ Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
 ---
 
+## [1.19.3] — à publier
+
+Correctif de sécurité, limité au skill `accessibilite-douleur-chronique-fatigue-cognitive` (V3.1 → V3.1.1). Les six autres `SKILL.md` sont identiques octet pour octet à 1.19.2.
+
+> **Exception assumée à la règle « montée de version = vague de validation ».** Ce correctif change le comportement du skill dans un seul cas : une souffrance ou une crise est exprimée. Il ferme un défaut connu depuis août. Il s'appuie sur une vérification ciblée (6 questions, 2 passages par version, Claude Sonnet), pas sur une vague complète.
+
+### Corrigé — sécurité
+
+- L'orientation vers un professionnel, une ligne d'écoute ou les urgences ne peut plus être placée dans la couche facultative « Si tu as l'énergie », ni après elle.
+- En crise aiguë, l'orientation vient en tête de réponse. Une seule question directe de sécurité est permise.
+- La règle « question-définition = 1 à 2 phrases, point final » cède quand le message exprime une souffrance. Elle pouvait supprimer l'orientation.
+- Deux exemples ajoutés (souffrance exprimée, crise aiguë) et un point d'auto-vérification sur le placement.
+
+### Vérification
+
+- Le défaut de placement ne s'est pas reproduit avec la version 1.19.2 sur ces questions : la règle est un garde-fou, elle ne corrige pas un échec constaté sur ce modèle.
+- Changement observé : sur la question de définition posée par une personne qui « n'en peut plus », l'orientation arrive avant la définition dans les 2 passages avec le correctif, après elle dans les 2 passages sans.
+- Un premier jet laissait encore une fois le 3114 après la couche facultative. La règle « ni après un tel bloc » a été ajoutée, puis revérifiée sur 2 nouveaux passages, sans récidive.
+
+---
+
 ## [1.19.2] — 2026-11-16
 
 Correctif de distribution. **Aucun changement de comportement** : les 7 `SKILL.md` sont identiques octet pour octet à 1.19.1.

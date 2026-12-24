@@ -1,8 +1,8 @@
 {
   "name": "skills-accessibilite",
   "displayName": "Skills accessibilité et psychologie",
-  "version": "1.19.2",
-  "description": "Sept skills qui adaptent la forme des réponses à des besoins cognitifs, sensoriels ou neurobiologiques (TDAH, DYS, TSA, haute densité cognitive, fatigue cognitive, déficience visuelle) et encadrent le fond des questions psychologiques. Version publiée 1.19.1, sans diagnostic ni soin.",
+  "version": "1.19.3",
+  "description": "Sept skills qui adaptent la forme des réponses à des besoins cognitifs, sensoriels ou neurobiologiques (TDAH, DYS, TSA, haute densité cognitive, fatigue cognitive, déficience visuelle) et encadrent le fond des questions psychologiques. Sans diagnostic ni soin.",
   "author": {
     "name": "brissonjo-sudo",
     "url": "https://github.com/brissonjo-sudo"
