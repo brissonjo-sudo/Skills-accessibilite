@@ -13,7 +13,7 @@ Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
 Publie l'état de `main` : trois skills raccourcis, les corrections issues du benchmark avec et sans skill, et le durcissement de l'outillage. **Exception assumée à la règle « montée de version = vague de validation »** : les skills « candidat » n'ont pas reçu de vague indépendante.
 
-La 1.19.3, correctif de sécurité du skill fatigue publié depuis `hotfix/1.19.2`, est reprise ici : ses cas 10 à 12, ses cas de co-activation (C8 à C10) et ses réponses fautives (`scripts/check_temoins_securite.py`). Son cas à messages successifs n'est pas repris : l'outillage de `main` n'admet qu'une banque par skill.
+La 1.19.3, correctif de sécurité du skill fatigue publié depuis `hotfix/1.19.2`, est reprise ici : ses cas 10 à 12, ses cas de co-activation (C8 à C10) et ses réponses fautives (`scripts/check_temoins_securite.py`). La marketplace est d'abord épinglée sur 1.19.3. Les skills raccourcis protègent aussi la mention d'un professionnel contre la couche facultative, et ne retiennent plus le numéro de crise quand des idées de mort sont exprimées. Son cas à messages successifs n'est pas repris : l'outillage de `main` n'admet qu'une banque par skill.
 
 ### Modifié — trois skills raccourcis (2026-12-24)
 

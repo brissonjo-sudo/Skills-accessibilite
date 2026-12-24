@@ -45,6 +45,9 @@ jobs:
       - name: Vérifier qu'aucune question de test n'est recopiée d'un skill
         run: python scripts/check_eval_leaks.py
 
+      - name: Vérifier que les contrôles de sécurité refusent les réponses fautives
+        run: python scripts/check_temoins_securite.py
+
       # La marketplace épingle un tag publié : sa version doit être celle du tag visé.
       - name: Vérifier les manifestes du plugin Claude Code
         run: |
