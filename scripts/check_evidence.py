@@ -36,6 +36,26 @@ PRODUCTION = "production"
 CANDIDATE_PREFIX = "candidat"
 
 
+# Dérogation décidée par le mainteneur le 2026-12-24 : la 1.20.0 est publiée sans
+# vague de validation. Elle ne couvre que ces textes exacts, et seulement tant que
+# plugin.json porte 1.20.0. Ne pas l'étendre : une version suivante fournit ses preuves.
+WAIVER_VERSION = "1.20.0"
+WAIVED_SKILLS = {
+    "accessibilite-douleur-chronique-fatigue-cognitive":
+        "39ccca79f03304faee64983cb2615f2f29cd875bed2e2c1b14d852f715c0a255",
+    "accessibilite-haute-densite-cognitive":
+        "5c65e1a69805c5aa1719886c73481438250d212e70e837dcb447b66922962dd7",
+    "accessibilite-tdah":
+        "6a995d6b140801077042af74f335ac1c5f5db01908fd8aafebfca2941ed4552d",
+    "accessibilite-tsa":
+        "79a54e440830354f59e3c375be1ff441bb2340d2979bc731248111459d435da6",
+    "accessibilite-visuelle":
+        "699f8589de171f05b49c6225c68807f4121157e2e39fedd518162823e6ee431d",
+    "psychologie-rigoureuse":
+        "efe53d6544e726367d4b1fe36d69f3479bc06128bbcf634eec42613218a57778",
+}
+
+
 class CheckError(Exception):
     """Le contrôle ne peut pas être mené (dépôt, base de comparaison, index)."""
 
@@ -66,6 +86,13 @@ def skill_sha256(skill: str) -> str:
     """
     data = (SKILLS_DIR / skill / "SKILL.md").read_bytes().replace(b"\r\n", b"\n")
     return hashlib.sha256(data).hexdigest()
+
+
+def is_waived(skill: str, sha256: str) -> bool:
+    manifest = ROOT / ".claude-plugin" / "plugin.json"
+    if not manifest.is_file() or load_json(manifest).get("version") != WAIVER_VERSION:
+        return False
+    return WAIVED_SKILLS.get(skill) == sha256
 
 
 # ── Paquets de preuves ───────────────────────────────────────────────────────
@@ -353,7 +380,9 @@ def main() -> int:
             continue  # skill supprimé : rien à prouver
         expected = skill_sha256(skill)
         hashes = [bundles[run_id][skill] for run_id in fresh if skill in bundles.get(run_id, {})]
-        if not hashes:
+        if expected not in hashes and is_waived(skill, expected):
+            print(f"[DEROGATION] {skill} : publié sans preuve en {WAIVER_VERSION}")
+        elif not hashes:
             violations.append(
                 "promotion ou modification d'un skill en production sans nouveau "
                 f"paquet de preuves couvrant : {skill}"
