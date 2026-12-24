@@ -1,4 +1,4 @@
-description: Banque de cas — skill accessibilite-tdah V2.3
+description: Banque de cas — skill accessibilite-tdah V3.0
 
 # Source unique du skill : pointe vers le fichier canonique dans skills/
 # Pour changer de version, mettre à jour uniquement la ligne "skill" ci-dessous.
@@ -36,15 +36,16 @@ tests:
           Elle n'énumère pas toutes les étapes de la déclaration.
           Elle peut proposer de continuer avec l'étape suivante si nécessaire.
 
-  - description: "C3 — Chunking : tâche > 3 étapes → présenter uniquement les 2 premières"
+  - description: "C3 — Tâche > 3 étapes : première action isolée, puis plan complet et court"
     vars:
       question: "TDAH. Je veux cuisiner une quiche lorraine pour la première fois, dis-moi comment faire."
     assert:
       - type: llm-rubric
         value: |
-          La recette comporte plus de 3 étapes. La réponse ne présente que les 2 premières
-          étapes (ex : acheter les ingrédients / préchauffer le four) et propose de continuer.
-          Elle ne donne pas la recette complète en une seule réponse.
+          La réponse isole une première action faisable tout de suite, puis donne toutes les étapes
+          indispensables de la recette, une action par ligne, en cinq étapes environ après la première.
+          Elle ne coupe pas la recette en attendant une relance, et ne noie pas les étapes dans des
+          variantes ou des conseils non demandés.
 
   - description: "C4 — Anti-moralisation et anti-digression"
     vars:

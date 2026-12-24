@@ -1,10 +1,10 @@
 ---
 tags: [skill, accessibilite, douleur-chronique, fatigue-cognitive, brain-fog, forme]
-version: V3
-statut: stable
+version: V4.0
+statut: candidat
 ---
 
-# Skill Accessibilité Douleur Chronique / Fatigue Cognitive — V3
+# Skill Accessibilité Douleur Chronique / Fatigue Cognitive — V4.0
 
 Skill de **forme** : économise le budget cognitif (lecture et traitement) des utilisateurs dont la capacité d'attention, de concentration et de mémoire de travail est réduite et **fluctuante**.
 
@@ -61,3 +61,4 @@ Douleur chronique, fatigue cognitive, brouillard mental (brain fog), fibromyalgi
 | V1 | Première version — déclencheur dual, réponse d'abord, modularité optionnelle, anti-injonction, anti-positivité toxique, sécurité éthique prioritaire. Run Claude 8/8. Run 2-LLM : Mistral 7/8, Gemini 7/8. |
 | V2 | Correctif ciblé : exception question-définition simple (1-2 phrases, sans couche optionnelle). Diagnostic run 2-LLM V1 : inflation sur définitions atomiques même étiquetées optionnelles. Run 2-LLM : Gemini 8/8 ✅, Mistral 7/8 (cas mélatonine résistant). |
 | V3 | Renforcement règle absolue : aucune couche optionnelle même brève/conditionnelle sur définition atomique ; exemple de calibrage négatif ajouté. Run 2-LLM : Mistral 8/8 ✅, Gemini 8/8 ✅ — **VERSION STABLE** |
+| V4.0 | Version courte ; active toute la conversation ; test du 24/12/2026 : `eval/analyse_skills_courts_20261224.md` |

@@ -7,6 +7,18 @@ Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
 ## [Non publié]
 
+### Modifié — trois skills raccourcis (2026-12-24)
+
+- **`accessibilite-tdah` V3.0, `accessibilite-douleur-chronique-fatigue-cognitive` V4.0, `accessibilite-visuelle` V2.0** : texte réécrit, deux à trois fois plus court. Ils restent actifs toute la conversation, jusqu'à « mode normal », et peuvent être lancés par leur commande.
+- **Souffrance exprimée** : la ressource de crise vient en tête en cas de danger, jamais dans une partie facultative. Sans signe de danger, un professionnel est nommé en une phrase, à la fin et non plus juste après l'accueil : ce renvoi réflexe dégradait les réponses au premier test.
+- **Preuves** : `eval/analyse_skills_courts_20261224.md`. Ce test ne suit pas le protocole canonique : les trois skills restent « candidat ». Aucun avantage sur Claude seul n'est démontré.
+- **TDAH** : une tâche à étapes reçoit une première action puis un plan complet et court, au lieu des deux premières étapes seulement. Le cas C3 de la banque suit cette règle.
+- **DYS et TSA** (en production) ne sont pas modifiés : le dépôt exige pour eux une vague conforme au protocole.
+
+### Ajouté — cas difficiles
+
+- `eval/cas_difficiles.json` : 90 cas (20 de réglage, 70 de test).
+
 Correctifs issus du premier benchmark contrôlé avec/sans skill (130 réponses appariées, aveugle, trois juges indépendants par variante). Deux régressions critiques corrigées — une de sécurité, une d'exactitude — plus un défaut de chargement présent depuis l'origine.
 
 > **Validation.** Ces correctifs s'appuient sur un run local non publié (`eval/runs/20260805-001935/` et sa vérification ciblée `eval/runs/20260805-181022-verif/`, répertoires ignorés par Git ; protocole `eval/prompt_benchmark_claude_code.md`). **Aucune preuve versionnée n'existe encore sous `eval/evidence/` : elle reste à produire.** Ce run a été conduit et jugé par le même agent que celui qui a écrit les correctifs : les montées de version restent **à confirmer par une vague indépendante**, d'où le statut « candidat » dans `docs/index_skills.md`.

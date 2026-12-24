@@ -29,11 +29,11 @@ supprimés, questions réécrites depuis). Ne pas en ajouter de nouveaux.
 | Skill | Fichier | Cas |
 |---|---|---|
 | Haute densité cognitive V3.2 | `promptfooconfig.yaml` | 9 |
-| Accessibilité visuelle V1.2 | `promptfooconfig_visuel.yaml` | 8 |
+| Accessibilité visuelle V2.0 | `promptfooconfig_visuel.yaml` | 8 |
 | TSA V4.1 | `promptfooconfig_tsa.yaml` | 11 |
-| Douleur chronique / Fatigue V3.2 | `promptfooconfig_fatigue.yaml` | 9 |
+| Douleur chronique / Fatigue V4.0 | `promptfooconfig_fatigue.yaml` | 9 |
 | DYS V3.1 | `promptfooconfig_dys.yaml` | 8 |
-| TDAH V2.3 | `promptfooconfig_tdah.yaml` | 10 |
+| TDAH V3.0 | `promptfooconfig_tdah.yaml` | 10 |
 | Psychologie rigoureuse V6.2 | `promptfooconfig_psychologie.yaml` | 8 |
 | Co-activation inter-skills | `promptfooconfig_coactivation.yaml` | 7 |
 
@@ -51,6 +51,11 @@ couverture.
 Chaque cas vise un skill (`target_skill`, `expected_activation`). Deux champs facultatifs
 décrivent les autres skills : `also_expected` (à sélectionner aussi) et `must_not_activate`
 (à ne pas sélectionner).
+
+`cas_difficiles.json` contient **90 cas plus longs et plus ambigus** (20 de réglage, 70 de test) : longues
+conversations où le besoin n'est dit qu'une fois, demandes lourdes, stéréotypes, souffrance exprimée. Les cas de la série 1
+et de la série 2 ont servi au test du 24/12/2026, décrit dans
+[`analyse_skills_courts_20261224.md`](analyse_skills_courts_20261224.md).
 
 ## Structure des assertions
 

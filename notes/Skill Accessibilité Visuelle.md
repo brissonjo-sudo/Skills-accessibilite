@@ -1,10 +1,10 @@
 ---
 tags: [skill, accessibilite, visuel, basse-vision, lecteur-ecran, forme]
-version: V1
-statut: stable
+version: V2.0
+statut: candidat
 ---
 
-# Skill Accessibilité Visuelle — V1
+# Skill Accessibilité Visuelle — V2.0
 
 Skill de **forme** : adapte la communication pour les utilisateurs ayant un déficit visuel — **basse vision** (lecture de texte agrandi, contraste, aération) et **cécité / lecteur d'écran** (lecture linéaire cellule par cellule, pas de rendu visuel).
 
@@ -53,3 +53,4 @@ Deux profils couverts :
 | Version | Changements principaux |
 |---|---|
 | V1 | Première version. Deux profils : basse vision et cécité/lecteur d'écran. Règles : application silencieuse, pas de références visuelles non autonomes, pas d'ASCII art, pas d'emojis décoratifs, tableaux lisibles linéairement, structure sémantique, alternatives textuelles. |
+| V2.0 | Version courte ; active toute la conversation ; test du 24/12/2026 : `eval/analyse_skills_courts_20261224.md` |

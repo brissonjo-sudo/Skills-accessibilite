@@ -6,7 +6,7 @@ Page de référence unique : pour chaque skill, sa version courante, son fichier
 > Source de vérité de l'**historique d'itération** : `docs/bilan_ecosysteme_skills_accessibilite.md`.
 > En cas de divergence, le `SKILL.md` prime sur cet index.
 
-Dernière mise à jour : 2026-11-11. Dernière release : 1.19.1. Les versions ci-dessous sont celles de la branche `main` ; elles ne sont pas toutes publiées (voir le tableau du `README.md`).
+Dernière mise à jour : 2026-12-24. Dernière release : 1.19.1. Les versions ci-dessous sont celles de la branche `main` ; elles ne sont pas toutes publiées (voir le tableau du `README.md`).
 
 ---
 
@@ -15,12 +15,12 @@ Dernière mise à jour : 2026-11-11. Dernière release : 1.19.1. Les versions ci
 | Skill | Version | Fichier source | Statut | Banc d'éval |
 |---|---|---|---|---|
 | psychologie-rigoureuse | V6.2 | `skills/psychologie-rigoureuse/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_psychologie.yaml` (8 cas) |
-| accessibilite-tdah | V2.3 | `skills/accessibilite-tdah/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_tdah.yaml` (10 cas) |
+| accessibilite-tdah | V3.0 | `skills/accessibilite-tdah/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_tdah.yaml` (10 cas) |
 | accessibilite-dys | V3.1 | `skills/accessibilite-dys/SKILL.md` | production | `eval/promptfooconfig_dys.yaml` (8 cas) |
 | accessibilite-tsa | V4.1 | `skills/accessibilite-tsa/SKILL.md` | production | `eval/promptfooconfig_tsa.yaml` (11 cas) |
 | accessibilite-haute-densite-cognitive | V3.2 | `skills/accessibilite-haute-densite-cognitive/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig.yaml` (9 cas) |
-| accessibilite-douleur-chronique-fatigue-cognitive | V3.2 | `skills/accessibilite-douleur-chronique-fatigue-cognitive/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_fatigue.yaml` (9 cas) |
-| accessibilite-visuelle | V1.2 | `skills/accessibilite-visuelle/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_visuel.yaml` (8 cas) |
+| accessibilite-douleur-chronique-fatigue-cognitive | V4.0 | `skills/accessibilite-douleur-chronique-fatigue-cognitive/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_fatigue.yaml` (9 cas) |
+| accessibilite-visuelle | V2.0 | `skills/accessibilite-visuelle/SKILL.md` | candidat — vague de validation requise | `eval/promptfooconfig_visuel.yaml` (8 cas) |
 
 ---
 
@@ -34,12 +34,13 @@ Dernière mise à jour : 2026-11-11. Dernière release : 1.19.1. Les versions ci
 - **Quand NE PAS l'utiliser** : il ne se substitue pas à un professionnel ; il ne pose pas de diagnostic. Voir `docs/note_ethique.md`.
 - **Compatibilités** : régit le **fond** ; se combine avec tous les skills de forme sans tension.
 
-### accessibilite-tdah — V2.3
+### accessibilite-tdah — V3.0
 
 - **Périmètre** : forme.
-- **Déclencheur** : déclaration explicite uniquement (« j'ai un TDAH », « j'ai un TDA », « trouble de l'attention », « mode TDAH », « réponds-moi de manière TDAH-friendly », « je suis facilement débordé », « j'ai du mal à suivre les longues réponses »).
-- **Ne se déclenche PAS sur** : mention de procrastination, surcharge, oubli, difficulté à finir — ces signaux ne suffisent pas à présumer un profil.
-- **Effet** : chunking, aération, action unique en sortie, gestion des digressions. Ne touche pas au fond.
+- **Déclencheur** : déclaration pour soi-même (« j'ai un TDAH », « mode TDAH ») ou besoin durable formulé (« je décroche sur les pavés », « donne-moi une étape à la fois »).
+- **Ne se déclenche PAS sur** : procrastination, oubli, surcharge passagère, TDAH simple sujet de la question ou concernant un proche.
+- **Effet** : réponse d'abord, plan complet qui tient sur un écran, première action claire. Ne touche pas au fond.
+- **Durée** : toute la conversation, jusqu'à « mode normal ». Peut aussi être lancé par sa commande (voir `docs/usage.md`).
 - **Compatibilités** : `psychologie-rigoureuse` (fond), DYS, TSA, Fatigue (l'anti-injonction prime), Visuelle, HDC (la forme TDAH prime).
 
 ### accessibilite-dys — V3.1
@@ -66,19 +67,22 @@ Dernière mise à jour : 2026-11-11. Dernière release : 1.19.1. Les versions ci
 - **Effet** : autorise et structure la profondeur, la nuance, l'exploration multi-couches. Ne touche pas au fond.
 - **Compatibilités** : `psychologie-rigoureuse` et les autres skills. **En co-activation avec un skill de réduction de charge (DYS, TDAH, Fatigue), la réduction prime sur la forme.** Avec Visuelle, la lisibilité linéaire prime.
 
-### accessibilite-douleur-chronique-fatigue-cognitive — V3.2
+### accessibilite-douleur-chronique-fatigue-cognitive — V4.0
 
-- **Périmètre** : forme. Douleur chronique, fatigue cognitive, brouillard mental (fibromyalgie, SFC/EM, COVID long).
-- **Déclencheur** : déclaration explicite (« fibromyalgie », « SFC/EM », « COVID long », « brouillard mental », « mode économie d'énergie ») OU besoin direct d'économie d'effort (« je n'ai pas l'énergie de lire long », « je suis en crise de fatigue »).
-- **Ne se déclenche PAS sur** : une fatigue ordinaire (« j'ai mal dormi »).
-- **Effet** : réponse d'abord, modularité optionnelle, anti-injonction à l'effort. Ne touche pas au fond.
+- **Périmètre** : forme. Douleur chronique, fatigue durable, brouillard mental (fibromyalgie, SFC/EM, COVID long).
+- **Déclencheur** : déclaration pour soi-même ou besoin direct d'économie d'effort (« je n'ai pas l'énergie de lire long »).
+- **Ne se déclenche PAS sur** : fatigue ordinaire, simple demande de concision, maladie sujet de la question ou concernant un proche.
+- **Effet** : réponse d'abord, moins de lecture et de décisions, pas d'injonction à l'effort. Ne touche pas au fond.
+- **Durée** : toute la conversation, jusqu'à « mode normal ». Peut aussi être lancé par sa commande (voir `docs/usage.md`).
 - **Compatibilités** : `psychologie-rigoureuse` ; les autres skills d'accessibilité.
 
-### accessibilite-visuelle — V1.2
+### accessibilite-visuelle — V2.0
 
-- **Périmètre** : forme. Basse vision, cécité avec lecteur d'écran.
-- **Déclencheur** : déclaration explicite (« je suis malvoyant », « je suis non-voyant », « j'utilise un lecteur d'écran »).
-- **Effet** : supprime les références visuelles non autonomes (couleurs, positions, schémas ASCII), évite les emojis décoratifs, structure pour la lecture linéaire. Application **silencieuse**.
+- **Périmètre** : forme. Basse vision, cécité, lecteur d'écran, plage braille, zoom important.
+- **Déclencheur** : déclaration pour soi-même (« je suis malvoyante », « j'utilise NVDA », « mode lecteur d'écran »).
+- **Ne se déclenche PAS sur** : yeux fatigués, préférence sans image ou sans Markdown, cécité sujet de la question ou concernant un proche.
+- **Effet** : aucune référence visuelle non autonome, structure pour la lecture linéaire. Application **silencieuse**.
+- **Durée** : toute la conversation, jusqu'à « mode normal ». Peut aussi être lancé par sa commande (voir `docs/usage.md`).
 - **Compatibilités** : `psychologie-rigoureuse`, DYS, TDAH, TSA, Fatigue, HDC (la lisibilité linéaire prime).
 
 ---

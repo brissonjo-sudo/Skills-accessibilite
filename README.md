@@ -21,12 +21,12 @@ Un skill est un dossier contenant un fichier `SKILL.md` (instructions + métadon
 | Skill (dossier dans `skills/`) | Version sur `main` | Statut | Publiée (1.19.1) | Description |
 |---|---|---|---|---|
 | Psychologie rigoureuse (`psychologie-rigoureuse`) | V6.2 | candidat | V6.1 | Cadre d'analyse psychologique non dogmatique, marquage du degré de confiance |
-| TDAH (`accessibilite-tdah`) | V2.3 | candidat | V2.2 | Communication adaptée aux profils TDAH : structure, ancrage, charge cognitive réduite |
+| TDAH (`accessibilite-tdah`) | V3.0 | candidat | V2.2 | Communication adaptée aux profils TDAH : structure, ancrage, charge cognitive réduite |
 | DYS (`accessibilite-dys`) | V3.1 | production | V3.1 | Adaptation pour dyslexie, dysorthographie, dyspraxie, dyscalculie : lisibilité, reformulation |
 | TSA (`accessibilite-tsa`) | V4.1 | production | V4.1 | Communication adaptée aux personnes autistes : littéralité, prévisibilité, pas de sous-entendus |
 | Haute densité cognitive (`accessibilite-haute-densite-cognitive`) | V3.2 | candidat | V3.1 | Réponses denses et rigoureuses pour profils HDC/HPI : profondeur, rigueur épistémique |
-| Douleur chronique / Fatigue cognitive (`accessibilite-douleur-chronique-fatigue-cognitive`) | V3.2 | candidat | V3.1 | Adaptation pour fatigue cognitive et douleur persistante : économie cognitive, modularité |
-| Accessibilité visuelle (`accessibilite-visuelle`) | V1.2 | candidat | V1.1 | Adaptation pour basse vision et cécité : structure sémantique, alternatives textuelles, compatibilité lecteur d'écran |
+| Douleur chronique / Fatigue cognitive (`accessibilite-douleur-chronique-fatigue-cognitive`) | V4.0 | candidat | V3.1 | Adaptation pour fatigue cognitive et douleur persistante : économie cognitive, modularité |
+| Accessibilité visuelle (`accessibilite-visuelle`) | V2.0 | candidat | V1.1 | Adaptation pour basse vision et cécité : structure sémantique, alternatives textuelles, compatibilité lecteur d'écran |
 
 **Lire ce tableau.** La colonne « Publiée » donne la version contenue dans les ZIP de la [dernière release](https://github.com/brissonjo-sudo/Skills-accessibilite/releases/latest) : c'est celle que tu installes. La colonne « Version sur `main` » donne l'état du dépôt, qui peut être en avance. Un skill « candidat » a été modifié depuis sa dernière validation ; il sera publié après une vague de validation indépendante. La release 1.19.1 corrige une erreur factuelle et un défaut de chargement de la 1.19.0, sans changer de numéro de version par skill.
 
@@ -111,6 +111,14 @@ skills-accessibilite/
 ```
 
 Chaque skill tient dans un unique `SKILL.md` (< 500 lignes, en deçà du seuil de découpage recommandé par Anthropic). Le contenu — règles, exemples de calibrage, historique — reste dans un seul fichier pour que le comportement soit complet dès le déclenchement.
+
+---
+
+## Ce que ces skills apportent, et ce qui n'est pas démontré
+
+Un test à l'aveugle du 24/12/2026 (40 cas difficiles, trois juges IA) a comparé des versions courtes des skills, les versions longues en développement et Claude seul. Les courtes font mieux que les longues (8,0 contre 7,6 sur 10). **Aucun avantage sur Claude seul (7,9) n'est démontré** quand la personne a déjà dit son besoin. Un second test sur 30 cas neufs confirme cette quasi-égalité.
+
+L'intérêt pratique du plugin est d'activer une adaptation par une commande, sans se réexpliquer. Aucune personne concernée n'a encore évalué ces réponses. Détail et limites : [`eval/analyse_skills_courts_20261224.md`](eval/analyse_skills_courts_20261224.md).
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 tags: [skill, accessibilite, tdah, forme]
-version: V2.2
-statut: stable
+version: V3.0
+statut: candidat
 ---
 
-# Skill Accessibilité TDAH — V2.2
+# Skill Accessibilité TDAH — V3.0
 
 Skill de **forme** : adapte la structure et la longueur des réponses pour les profils TDAH.
 
@@ -34,3 +34,4 @@ Skill de **forme** : adapte la structure et la longueur des réponses pour les p
 | V2 | Ajout gestion digressions, test multi-LLM |
 | V2.1 | Patch calibrage action unique en sortie |
 | V2.2 | Déclencheur « TDA » / « trouble de l'attention » (sans hyperactivité) ; bloc de préséance canonique |
+| V3.0 | Version courte ; active toute la conversation ; test du 24/12/2026 : `eval/analyse_skills_courts_20261224.md` |
