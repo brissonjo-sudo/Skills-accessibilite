@@ -1,0 +1,6 @@
+- role: user
+  content: "{{tour1}}"
+- role: assistant
+  content: "{{reponse1}}"
+- role: user
+  content: "{{question}}"

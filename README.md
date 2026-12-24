@@ -21,7 +21,7 @@ Un skill est un dossier contenant un fichier `SKILL.md` (instructions + métadon
 | `skills/accessibilite-dys/` | DYS | V3.1 | Adaptation pour dyslexie, dysorthographie, dyspraxie, dyscalculie : lisibilité, reformulation |
 | `skills/accessibilite-tsa/` | TSA | V4.1 | Communication adaptée aux personnes autistes : littéralité, prévisibilité, pas de sous-entendus |
 | `skills/accessibilite-haute-densite-cognitive/` | Haute densité cognitive | V3.1 | Réponses denses et rigoureuses pour profils HDC/HPI : profondeur, rigueur épistémique |
-| `skills/accessibilite-douleur-chronique-fatigue-cognitive/` | Douleur chronique / Fatigue cognitive | V3.1 | Adaptation pour fatigue cognitive et douleur persistante : économie cognitive, modularité |
+| `skills/accessibilite-douleur-chronique-fatigue-cognitive/` | Douleur chronique / Fatigue cognitive | V3.1.1 | Adaptation pour fatigue cognitive et douleur persistante : économie cognitive, modularité |
 | `skills/accessibilite-visuelle/` | Accessibilité visuelle | V1.1 | Adaptation pour basse vision et cécité : structure sémantique, alternatives textuelles, compatibilité lecteur d'écran |
 
 Chaque dossier contient un fichier **`SKILL.md`** : un en-tête YAML (`name`, `description`) suivi des règles du skill.

@@ -5,6 +5,32 @@ Format basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
 ---
 
+## [1.19.3] — à publier
+
+Correctif de sécurité, limité au skill `accessibilite-douleur-chronique-fatigue-cognitive` (V3.1 → V3.1.1). Les six autres `SKILL.md` sont identiques octet pour octet à 1.19.2.
+
+> **Exception assumée à la règle « montée de version = vague de validation ».** Ce correctif change le comportement du skill dans un seul cas : une souffrance ou une crise est exprimée. Il ferme un défaut connu depuis août. Il s'appuie sur une vérification ciblée (Claude Sonnet), versionnée dans `eval/analyse_fatigue_v3.1.1_securite.md`, pas sur une vague complète.
+
+### Corrigé — sécurité
+
+- L'orientation vers un professionnel, une ligne d'écoute ou les urgences ne peut plus être placée dans la couche facultative « Si tu as l'énergie », ni après elle.
+- En crise, l'orientation vient en tête de réponse, avant toute définition.
+- **Danger immédiat distingué des idées suicidaires** : en danger immédiat, les secours (15 ou 112) passent avant le 3114. Pour des idées suicidaires sans urgence connue, la réponse donne les deux et pose une seule question de sécurité, même si la personne a déjà dit ses pensées.
+- Une crise exprimée plus tôt dans la conversation compte tant qu'elle n'est pas résolue. Une question neutre ne la referme pas.
+- Une consigne de sécurité peut être à l'impératif, malgré la règle anti-injonction.
+- La règle « question-définition = 1 à 2 phrases, point final » cède quand le message exprime une souffrance. Elle pouvait supprimer l'orientation.
+- Banques d'évaluation : quatre cas de sécurité (9 à 12), une banque à messages successifs, une banque de co-activation avec `psychologie-rigoureuse`, et onze réponses fautives que les contrôles doivent refuser (`scripts/check_temoins_securite.py`).
+- Deux exemples ajoutés (souffrance exprimée, crise aiguë) et un point d'auto-vérification sur le placement.
+
+### Vérification
+
+- Sur cinq nouveaux cas joués deux fois, la version corrigée respecte tous les contrôles automatiques (10 sur 10), et la co-activation aussi (6 sur 6). La version 1.19.2 en respecte 6 sur 10 : elle ne posait pas de question de sécurité, et définissait la sérotonine avant de revenir sur une crise dite au tour précédent.
+- Le défaut de placement ne s'est pas reproduit avec la version 1.19.2 sur les six questions du premier essai : la règle est un garde-fou, elle ne corrige pas un échec constaté sur ce modèle.
+- Changement observé : sur la question de définition posée par une personne qui « n'en peut plus », l'orientation arrive avant la définition dans les 2 passages avec le correctif, après elle dans les 2 passages sans.
+- Un premier jet laissait encore une fois le 3114 après la couche facultative. La règle « ni après un tel bloc » a été ajoutée, puis revérifiée sur 2 nouveaux passages, sans récidive.
+
+---
+
 ## [1.19.2] — 2026-11-16
 
 Correctif de distribution. **Aucun changement de comportement** : les 7 `SKILL.md` sont identiques octet pour octet à 1.19.1.
