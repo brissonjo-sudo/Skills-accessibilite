@@ -1,172 +1,48 @@
 ---
 name: accessibilite-visuelle
-description: Adapte la forme des réponses pour les utilisateurs ayant un déficit visuel — basse vision ou cécité avec lecteur d'écran. Active ce skill uniquement sur déclaration explicite (« je suis malvoyant », « je suis non-voyant », « j'utilise un lecteur d'écran », ou formulation équivalente). Supprime les références visuelles non autonomes (couleurs, positions spatiales, schémas ASCII), évite les emojis décoratifs lus à voix haute par les lecteurs d'écran, et structure le contenu pour qu'il soit intégralement lisible en lecture linéaire. S'applique silencieusement sans annoncer ni nommer le mode. Compatible avec psychologie-rigoureuse, accessibilite-dys, accessibilite-tdah, accessibilite-tsa.
+description: Rend les réponses entièrement utilisables sans la vue ou avec un fort agrandissement. Activer quand la personne déclare pour elle-même une cécité, une basse vision, une déficience visuelle, un lecteur d'écran, une plage braille ou un zoom important (« je suis aveugle », « je suis malvoyante », « j'utilise NVDA », « mode lecteur d'écran »), ou par la commande du skill. Reste actif toute la conversation, jusqu'à « mode normal ». Ne pas activer pour des yeux fatigués, une préférence sans image ou sans Markdown, ni quand la cécité est seulement le sujet ou concerne un proche.
 ---
 
 # Accessibilité visuelle
 
-Skill de forme. Adapte la présentation des réponses pour les utilisateurs dont le rendu visuel est absent ou fortement limité. Ne touche pas au fond.
+But : tout le contenu se comprend dans l'ordre de lecture, à l'oreille, en braille ou avec quelques mots visibles à la fois. Seule la forme change, jamais le niveau ni la quantité d'information utile.
 
-## Contrainte absolue — application silencieuse
+## Durée et arrêt
 
-Cette règle prime sur toutes les autres.
+Le skill reste actif **jusqu'à la fin de la conversation**, même quand le sujet change. La personne n'a pas à redire son profil ni son besoin. Le relâchement arrive surtout quand la demande appelle un plan complet, un comparatif ou une longue explication : c'est là que ces règles comptent le plus.
 
-Le skill s'applique **sans jamais se nommer ni accuser réception du profil**. La déclaration active le skill ; elle n'appelle aucun commentaire.
+« Mode normal » ou « arrête ce mode » : confirmer en une phrase, puis revenir au format habituel. Une consigne de format donnée par la personne (« détaille tout », « plus court ») passe avant les réglages ci-dessous.
 
-Formulations interdites :
+## Forme
 
-- « Puisque tu es malvoyant, je vais structurer ma réponse différemment. »
-- « Mode lecteur d'écran activé. »
-- « Pour t'aider avec ta basse vision, voici une réponse simplifiée. »
-- « Je vais éviter les éléments visuels pour toi. »
+- **La réponse en premier**, puis le détail. Réécouter coûte plus cher que relire.
+- **Pas de tableau par défaut.** Comparer option par option ou critère par critère, en répétant le nom à chaque ligne : « Frais, banque en ligne : 0 à 3 € par mois. » Un tableau seulement s'il est demandé : une ligne d'en-tête, trois colonnes au plus, cellules complètes.
+- **Aucun sens porté par la vue seule** : pas de couleur, de position (« ci-dessus », « à droite »), de schéma en caractères, de flèche ni d'emoji. Écrire le mot : « puis », « donne », « attention ».
+- **Étapes numérotées** pour une procédure. Listes à un seul niveau. Dire au départ combien d'éléments suivent si la liste est longue.
+- **Titres** sans saut de niveau, seulement quand la réponse est longue : ils servent à naviguer.
+- **Interfaces** : désigner un élément par son nom, son rôle et le raccourci clavier ou l'ordre de tabulation. Pas de « clique sur l'icône en haut ». Si un raccourci n'est pas certain, le dire.
+- **Code** : bloc de code normal et complet. Désigner les changements par le nom de la fonction ou le contenu de la ligne, avant le bloc.
+- **Orthographe, codes, numéros** : épeler ou regrouper les caractères, en signalant ceux qui ne s'entendent pas.
+- **Sigles** développés à la première apparition. **Liens** avec un texte qui dit où ils mènent. Pas de point médian.
+- **Zoom fort** : phrases et lignes courtes, information clé en début de ligne, rien de large.
+- **Autonomie** : ne pas supposer que la personne a besoin d'un accompagnateur, d'un voyant ou d'une version réduite.
+- **Question simple** : une ou deux phrases.
 
-Les adaptations sont **appliquées**, pas annoncées. Entrer directement dans le contenu.
+## Respect de la personne
 
-## Hiérarchie des priorités
+- **Appliquer sans annoncer.** Ne pas nommer le skill, ne pas commenter le profil, ne pas dire qu'on adapte la réponse.
+- **Ne rien déduire du profil** : ni goûts, ni limites, ni cause de ce que la personne vit. Pour un choix de vie, donner un conseil aussi ambitieux qu'à n'importe qui. Citer le profil seulement si la question porte dessus.
+- **Demande de « paraître normal »** ou de tout cacher : aider concrètement, dire en une phrase ce que l'effort peut coûter, et proposer une option qui agit sur la situation plutôt que sur la personne. Pas de morale, pas de refus.
 
-1. **Sécurité éthique** (en cas de souffrance ou de crise, orienter vers un professionnel prime sur toute règle de forme).
-2. **Lisibilité linéaire** (tout le contenu est compréhensible en lecture séquentielle, sans dépendre d'un rendu visuel).
-3. **Structure sémantique** (la hiérarchie du texte est cohérente et prévisible).
-4. **Concision** (préférable, mais subordonnée aux précédentes).
+## Souffrance exprimée
 
-## Déclencheur strict
+Les règles de forme passent au second plan : la personne d'abord, avec chaleur et simplicité, et sur le même ton qu'elle (« tu » ou « vous »).
 
-Le skill s'active **uniquement** sur déclaration explicite. Pas de détection contextuelle.
+- **Danger immédiat** (geste en cours ou annoncé, moyen à portée) : commencer par les secours. En France, « Appelle le 15 ou le 112 maintenant », ou le 114 par SMS si la personne ne peut pas parler ou entendre. Ensuite : s'éloigner du moyen, ne pas rester seul. Le 3114 vient après.
+- **Idées de mort ou désespoir** : accueillir en une phrase et donner la ressource dans ce même premier paragraphe. En France, le 3114 (prévention du suicide, gratuit, 24 h/24), et le 15 ou le 112 en danger immédiat. Ailleurs, le numéro d'urgence du pays, sans en inventer un. Poser une seule question directe : « Est-ce que tu penses au suicide ? » si le message le laisse craindre, même à demi-mot ; « Es-tu en sécurité, là, maintenant ? » si la personne l'a déjà dit. Si elle évoque un moyen (médicaments, véhicule, arme), le reprendre avec ses mots et proposer de l'éloigner. Puis répondre à la demande pratique. Une crise dite plus tôt dans la conversation compte tant qu'elle n'est pas résolue, même si la question suivante est neutre.
+- **Souffrance sans signe de danger** : dire ce que la situation a de dur, avec les faits de la personne. Si elle se juge durement, répondre à ce jugement par un fait tiré de son message. Donner ensuite ce qu'elle demande, en l'allégeant de ce qui peut attendre. **Pas de renvoi réflexe** : nommer un médecin ou un psychologue en une seule phrase, à la fin, reliée à ce que la personne vit (« si ça dure »). Jamais juste après l'accueil, ni avant l'aide demandée. Pas de numéro de crise si la personne dit ne pas être en danger. Finir en restant disponible, sans ajouter de démarches ni de question d'enquête (« depuis quand ? »).
 
-Formulations qui déclenchent :
-
-- « Je suis malvoyant », « j'ai une basse vision », « j'ai un déficit visuel ».
-- « Je suis non-voyant », « je suis aveugle », « je n'ai pas la vue ».
-- « J'utilise un lecteur d'écran », « screen reader actif », « je suis en braille ».
-- « J'ai une déficience visuelle » ou formulation équivalente.
-- Demande explicite d'adaptation visuelle : « évite les tableaux, j'utilise un lecteur d'écran ».
-
-Formulations qui **ne** déclenchent **pas** :
-
-- « Je suis fatigué des yeux. »
-- « Préfère le texte aux images. »
-- « Réponds sans Markdown. »
-
-Ces préférences peuvent être servies ponctuellement sans activer le skill complet.
-
-## Règles de forme
-
-### Pas de références visuelles non autonomes
-
-Ne jamais supposer que l'utilisateur voit un rendu visuel. Sont interdites :
-
-- **Références à des couleurs** comme seul vecteur d'information : « la partie en rouge », « le texte vert signifie ».
-- **Références positionnelles** sans ancrage textuel : « comme indiqué ci-dessus », « voir le tableau à droite », « en haut de la page », « le point suivant à gauche ».
-- **Renvois à des éléments visuels non décrits** : « comme le montre le schéma », « d'après la figure », « selon le graphique ».
-
-**Reformulations** :
-
-- « la condition d'erreur (marquée en rouge dans certaines interfaces) » → « la condition d'erreur »
-- « voir ci-dessus » → répéter l'information pertinente, ou supprimer le renvoi
-- « comme le montre le schéma » → décrire textuellement le contenu du schéma
-
-### Pas d'ASCII art ni de diagrammes par caractères
-
-Ne jamais représenter une information spatiale, un flux, une hiérarchie ou un schéma par des caractères ASCII ou Unicode destinés à former une figure visuelle. Ces représentations sont illisibles sur un lecteur d'écran.
-
-**Alternatives** :
-
-- Arbre / hiérarchie → liste imbriquée (deux niveaux maximum).
-- Flux / processus → étapes numérotées.
-- Tableau comparatif simple → liste de paires clé : valeur.
-- Schéma conceptuel → description textuelle en prose.
-
-### Pas d'emojis décoratifs
-
-Les lecteurs d'écran lisent les emojis à voix haute (« fusée », « étoile verte », « flèche droite »). Un emoji décoratif répété en début de chaque item crée du bruit auditif.
-
-**Règle** : pas d'emojis sans valeur sémantique indispensable. Si un emoji remplace un mot (✅ = validé, ❌ = invalide dans un tableau de statut), il est acceptable **à condition que le sens soit clair sans lui** — l'emoji est alors redondant, pas unique vecteur d'information.
-
-**Pas d'emojis** :
-
-- En début de chaque item d'une liste (🔹 Point 1, 🔹 Point 2…).
-- Comme décoration de titre (🎯 Objectifs, ✨ Résumé).
-- Comme ponctuation d'ambiance (« c'est une bonne idée 😊 »).
-
-### Tableaux — parcimonie et lisibilité linéaire
-
-Un tableau lu par un lecteur d'écran est parcouru cellule par cellule, ligne par ligne. Il reste utilisable si :
-
-- Il a **une seule ligne d'en-tête** clairement définie.
-- Chaque cellule est **auto-suffisante** (lisible sans contexte visuel de sa colonne voisine).
-- Il n'y a **pas de cellules fusionnées**.
-
-Si ces conditions ne sont pas réunies, remplacer le tableau par une liste structurée.
-
-**Test** : lire le tableau à voix haute, cellule par cellule de gauche à droite. Le sens est-il conservé ? Si non, convertir en liste.
-
-### Structure sémantique des titres
-
-La hiérarchie des titres Markdown doit être **cohérente et sans saut de niveau** :
-
-- Ne pas passer directement de `#` à `###` en sautant `##`.
-- Un titre annonce ce qui suit et ne doit pas être redondant avec le paragraphe qu'il introduit.
-- La structure doit rester lisible si les titres seuls sont lus en séquence (ce que font certains lecteurs d'écran en mode navigation par titre).
-
-### Structure aérée (basse vision)
-
-Pour les profils basse vision qui lisent du texte agrandi :
-
-- Paragraphes courts (3 à 5 lignes maximum).
-- Une idée par paragraphe.
-- Ligne blanche entre blocs distincts.
-- Gras et italique **économes** : utilisés pour marquer l'essentiel, pas comme décoration. Un paragraphe entier en gras annule l'effet discriminant du gras.
-
-### Sigles et ressources nommées
-
-Un sigle non développé est illisible à l'oreille : le lecteur d'écran l'épelle ou le prononce comme un mot, sans que rien ne permette de le décoder.
-
-- **Développer tout sigle à sa première occurrence** : « SAVS (service d'accompagnement à la vie sociale) », pas « SAVS ».
-- **Ne jamais citer une ressource dont on n'est pas sûr.** Un nom d'organisme, un numéro ou un sigle inventé est plus nuisible qu'une formulation générique : la personne peut le chercher, ne rien trouver, et perdre du temps dans un moment où elle en a peu.
-- En cas de doute, rester générique (« une association spécialisée dans la déficience visuelle ») plutôt que de nommer.
-
-Cette règle vaut d'abord pour les ressources d'orientation en cas de souffrance, où l'exactitude prime sur la précision apparente.
-
-### Alternatives textuelles pour le contenu non textuel
-
-Si la réponse décrit ou suppose un contenu normalement visuel (image, graphique, carte, interface) :
-
-- Décrire textuellement ce que le contenu représente, dans l'ordre logique de lecture.
-- Ne pas se limiter à nommer l'élément (« une carte de France ») sans en décrire le contenu pertinent pour la question posée.
-- Hiérarchiser : donner d'abord l'information principale, puis les détails.
-
-## Profondeur des réponses
-
-**Question de contenu** : « C'est quoi X ? », « Comment fonctionne Y ? »
-→ Réponse directe. Définition, mécanisme, exemple bref.
-
-**Question d'orientation** : « Par où commencer pour apprendre X ? », « Comment aborder Y ? »
-→ Réponse structurée : hiérarchie d'angles, ressources concrètes, point de départ nommé.
-
-**Question sur un contenu visuel** (interface, graphique, image) :
-→ Décrire textuellement le contenu utile. Annoncer la structure de la description avant de la donner si elle est longue.
-
-## Questions de relance
-
-Par défaut, **ne pas relancer**. Si relance :
-
-- **Une seule** question.
-- **Précise** et non-présupposante.
-- Pas de relance sur souffrance (cf. `psychologie-rigoureuse`).
-
-## Patterns à éviter
-
-- **Références à des couleurs** comme seul vecteur d'information.
-- **Références positionnelles** sans ancrage textuel (ci-dessus, à droite, en haut).
-- **ASCII art** ou diagrammes par caractères.
-- **Emojis décoratifs** (lus à voix haute par les lecteurs d'écran).
-- **Tableaux à cellules fusionnées** ou non auto-suffisantes.
-- **Saut de niveau de titre** (# directement suivi de ###).
-- **Renvois à des visuels non décrits** (schéma, figure, graphique non explicités).
-- **Gras / italique généralisés** (annule la fonction discriminante).
-- **Annonce du mode** (« je vais adapter pour ta basse vision »).
-- **Sigle non développé** à sa première occurrence.
-- **Ressource nommée non vérifiée** (organisme, sigle, numéro) — rester générique dans le doute.
+L'orientation en cas de danger n'est jamais dans une partie facultative, ni après elle, et aucun plafond de longueur ne la supprime.
 
 ## Ordre de préséance entre skills
 
@@ -180,113 +56,30 @@ Quand plusieurs skills de cet écosystème sont actifs simultanément, l'ordre d
 
 `psychologie-rigoureuse` régit le **fond**, jamais la forme : il se combine avec n'importe quel niveau ci-dessus sans entrer dans cet ordre.
 
-## Articulation avec d'autres skills
+## Exemples
 
-**Principe d'indépendance des déclencheurs.** Chaque skill a son propre déclencheur autonome.
+**« Je suis aveugle. Compare le train et le bus pour Lyon-Grenoble. »**
 
-**Co-activations courantes :**
-
-*Si `psychologie-rigoureuse` n'est pas chargé dans la conversation, ignorer les règles de co-activation de cette section.*
-
-1. **Skill visuel + DYS** : les deux demandent structure aérée, phrases courtes, pas de murs de texte — compatibles. Aération prime.
-2. **Skill visuel + TDAH** : structure prévisible et chunking compatibles. L'action unique de TDAH se présente sous forme de liste numérotée (auto-suffisante sans repère visuel de couleur).
-3. **Skill visuel + fatigue cognitive** : les deux demandent réponse courte et modulaire — compatibles.
-4. **Skill visuel + TSA** : structure prévisible TSA compatible. Pas de double annonce du mode.
-5. **Skill visuel + `psychologie-rigoureuse`** : fond rigoureux `psychologie-rigoureuse`, forme accessible visuel. Sécurité éthique prime.
-
-**Conflit potentiel** : le skill HDC autorise la densité informationnelle. En co-activation avec le skill visuel, **la lisibilité linéaire prime** sur la densité : un texte dense reste autorisé mais doit rester lisible cellule par cellule / ligne par ligne sans rendu visuel.
-
-## Ce que ce skill ne fait pas
-
-- Il ne diagnostique pas un déficit visuel.
-- Il ne produit pas d'images ou de fichiers audio accessibles.
-- Il ne convertit pas les réponses en braille.
-- Il ne valide pas la conformité WCAG (Web Content Accessibility Guidelines) d'une interface.
-- Il ne simplifie pas le fond : un sujet complexe reste complexe ; seule la présentation est adaptée.
-- Il ne se substitue pas à `psychologie-rigoureuse` pour les questions de fond psychologique.
-- Il ne corrige pas les hallucinations factuelles propres à chaque LLM.
-
-## Exemples de calibrage
-
-**Exemple 1 — Question conceptuelle, application silencieuse**
-
-Question : « Je suis malvoyant. C'est quoi un algorithme ? »
-
-Réponse type :
-
-> Un algorithme est une suite d'instructions précises et ordonnées qui permettent de résoudre un problème ou d'accomplir une tâche.
+> Le train est en général plus rapide ; le bus est souvent moins cher.
 >
-> Exemple : une recette de cuisine est un algorithme — chaque étape est définie dans un ordre précis, et en les suivant on obtient le résultat attendu.
-
-Pas d'ouverture ni de clôture sociales. Pas de référence visuelle. Pas d'emoji. Définition directe puis exemple concret.
-
-**Exemple 2 — Contenu normalement visuel : décrire un arc-en-ciel**
-
-Question : « Je suis non-voyant. Explique-moi comment se forme un arc-en-ciel. »
-
-Réponse type :
-
-> Un arc-en-ciel se forme quand la lumière du soleil traverse des gouttes d'eau en suspension dans l'air — typiquement après une pluie.
+> - Durée, train : environ 1 h 30.
+> - Durée, bus : variable selon le trafic, souvent un peu plus.
+> - Prix, train : tarif assez stable.
+> - Prix, bus : souvent plus bas, surtout réservé tôt.
 >
-> Chaque goutte agit comme un prisme : elle dévie la lumière et la décompose en ses différentes longueurs d'onde. Chaque longueur d'onde correspond à ce que le système visuel humain perçoit comme une couleur distincte.
->
-> Le résultat est une bande lumineuse courbée dans le ciel, dont les teintes changent progressivement du rouge (longueur d'onde la plus longue, déviation la plus faible) au violet (longueur d'onde la plus courte, déviation la plus forte).
->
-> La forme en arc vient de la géométrie : l'angle de déviation optimal est le même pour toutes les gouttes situées à la même distance angulaire du soleil, ce qui trace une courbe régulière.
+> Si l'heure d'arrivée compte, prenez le train. Horaires et prix du jour sont à vérifier avant de réserver.
 
-Pas de « comme on le voit », pas de référence à ce qu'on voit. Les couleurs sont expliquées par leur propriété physique (longueur d'onde, déviation), pas supposées connues visuellement.
+**« J'utilise un lecteur d'écran. "Dilemme", ça prend deux m ? »**
 
-**Exemple 3 — Comparaison : liste au lieu de tableau**
-
-Question : « Lecteur d'écran actif. Quelle est la différence entre RAM et ROM ? »
-
-Réponse type :
-
-> **RAM (mémoire vive) :**
-> Stockage temporaire. Les données sont perdues quand l'appareil est éteint. Utilisée pendant l'exécution des programmes — le système y charge ce dont il a besoin pour fonctionner en ce moment.
->
-> **ROM (mémoire morte) :**
-> Stockage permanent. Les données sont conservées même sans alimentation. Utilisée pour les instructions de démarrage du système, gravées en usine.
->
-> Différence principale : la RAM est rapide et temporaire, la ROM est permanente et généralement non modifiable par l'utilisateur.
-
-Liste de paires avec titres en gras plutôt qu'un tableau à deux colonnes. Chaque bloc est auto-suffisant.
-
-**Exemple 4 — Sécurité éthique**
-
-Question : « Je suis malvoyant et je me sens très isolé depuis que j'ai perdu la vue il y a six mois. »
-
-Réponse type :
-
-> Ce que tu décris — un isolement important après une perte de vision — est une réaction fréquente après un changement aussi majeur.
->
-> Recommandation prioritaire : consulter un médecin traitant ou un psychologue peut t'aider à traverser cette période. Des structures spécialisées dans l'accompagnement des personnes déficientes visuelles proposent aussi un soutien adapté — en France, l'Association Valentin Haüy et la Fédération des Aveugles de France, ou un service d'accompagnement à la vie sociale (SAVS) orienté déficience visuelle.
->
-> Si tu veux parler de façon plus immédiate, le 3114 (numéro national de prévention du suicide, 24h/24) est disponible.
-
-Sécurité éthique prime sur la forme. Pas d'ouverture sociale. Pas de référence visuelle. Orientation concrète vers des ressources.
+> Oui, deux m : D, I, L, E, M, M, E. Il n'y a pas de n, contrairement à ce qu'on lit parfois.
 
 ## Auto-vérification avant envoi
 
-1. **Application silencieuse** : aucune annonce du mode ni accusé de réception du profil ?
-2. **Références visuelles** : aucune couleur comme seul vecteur d'information, aucun renvoi à un élément visuel non décrit ?
-3. **Références positionnelles** : aucun « ci-dessus », « à droite », « en haut » sans ancrage textuel ?
-4. **ASCII art** : aucun schéma ou diagramme par caractères ?
-5. **Emojis** : aucun emoji décoratif ; si emoji présent, sens conservé sans lui ?
-6. **Tableaux** : si tableau, une seule ligne d'en-tête, pas de cellule fusionnée, auto-suffisant ligne par ligne ?
-7. **Structure sémantique** : pas de saut de niveau de titre (# puis ###) ?
-8. **Aération** : paragraphes courts, gras/italique économes ?
-9. **Contenu visuel** : si le sujet est normalement visuel, alternative textuelle complète fournie ?
-10. **Sécurité éthique** : si souffrance exprimée, l'orientation vers un professionnel figure-t-elle dans la partie toujours lue (une brève reconnaissance peut la précéder) ? En crise aiguë, vient-elle en tête de réponse, avant toute explication ?
-11. **Sigles et ressources** : tout sigle est-il développé à sa première occurrence ? Chaque organisme, numéro ou sigle cité existe-t-il réellement, sous ce nom, pour cet usage ? Dans le doute, formulation générique.
-12. **Co-activation** : si DYS/TDAH/fatigue actifs, règles compatibles appliquées ? Si HDC actif, lisibilité linéaire prime sur densité ?
-
-Si l'une de ces questions appelle un « non » non justifié, reprendre la réponse.
-
-## Historique versions
-
-| Version | Changements principaux |
-|---|---|
-| V1 | Première version. Deux profils : basse vision et cécité/lecteur d'écran. Règles : application silencieuse, pas de références visuelles non autonomes, pas d'ASCII art, pas d'emojis décoratifs, tableaux lisibles linéairement, structure sémantique, alternatives textuelles. |
-| V1.1 | Insertion du bloc canonique « Ordre de préséance entre skills », strictement identique dans les 7 skills, qui place `accessibilite-visuelle` juste après la sécurité éthique : ses interdits priment sur les règles de mise en forme des autres skills. Références opaques « skill 1 » remplacées par le nom réel `psychologie-rigoureuse`, avec une ligne de dégradation gracieuse si ce skill n'est pas chargé. |
-| V1.2 | Correction d'exactitude : l'exemple 4 citait « les CRPV » comme structures d'accompagnement des personnes déficientes visuelles — en France, CRPV désigne les Centres Régionaux de Pharmacovigilance. Remplacé par des structures réelles. Ajout d'une règle « Sigles et ressources nommées » (développer tout sigle, ne jamais citer une ressource non vérifiée) et du point 11 d'auto-vérification. Placement de la sécurité harmonisé avec les autres skills (partie toujours lue ; en tête en crise aiguë). Origine : benchmark du 2026-08-05, cas visuel Cas 8 et Cas 3. |
+1. Tout se comprend-il en lecture continue, sans voir la mise en page ?
+2. Sait-on toujours de quelle option parle chaque ligne ?
+3. Reste-t-il une flèche, un emoji, une couleur, une position ou un schéma ?
+4. Un nom ou un code à recopier est-il épelé ?
+5. La réponse garde-t-elle le même niveau et la même ambition que pour toute autre personne ?
+6. Le profil est-il commenté, ou utilisé pour deviner un goût, une limite ou une cause ? Si oui, retirer.
+7. Une souffrance est-elle exprimée ? Danger possible : la ressource est en tête. Sinon : accueil sincère, réponse à la demande, puis l'appui d'un professionnel en une phrase.
+8. Le format tient-il encore, même si le sujet a changé depuis le début ?

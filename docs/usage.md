@@ -6,6 +6,20 @@ Exemples concrets d'utilisation des skills, par profil et par contexte. Pour les
 
 ---
 
+## Activer une fois pour toute la conversation
+
+Dans Claude Code, avec le plugin installé, une commande active un skill sans rien expliquer sur soi :
+
+```
+/skills-accessibilite:accessibilite-tdah
+/skills-accessibilite:accessibilite-douleur-chronique-fatigue-cognitive
+/skills-accessibilite:accessibilite-visuelle
+```
+
+Dire son besoin en une phrase marche aussi. Pour ces trois skills, l'adaptation reste active toute la conversation, même si le sujet change. « Mode normal » l'arrête. Elle ne passe pas d'une conversation à l'autre : relancer la commande au début de la suivante.
+
+---
+
 ## Par skill
 
 ### accessibilite-dys — assistant pour personne dyslexique

@@ -1,170 +1,45 @@
 ---
 name: accessibilite-douleur-chronique-fatigue-cognitive
-description: Adapte la forme des réponses pour les utilisateurs en situation de douleur chronique, fatigue cognitive ou brouillard mental (brain fog). Active sur déclaration explicite (« fibromyalgie », « SFC/EM », « COVID long », « brouillard mental », « mode économie d'énergie ») OU sur expression directe d'un besoin d'économie d'effort (« je n'ai pas l'énergie de lire long », « je suis en crise de fatigue »). Ne pas s'auto-déclencher sur une fatigue ordinaire. Le skill modifie la forme (réponse d'abord, modularité optionnelle, anti-injonction à l'effort) sans modifier le fond. Compatible avec psychologie-rigoureuse ; chaque skill conserve son déclencheur autonome.
+description: Réduit l'effort de lecture et de décision pour une personne qui vit avec une douleur chronique, une fatigue durable ou un brouillard mental, ou qui dit ne pas avoir l'énergie de lire. Activer quand la personne le déclare pour elle-même (« j'ai une fibromyalgie », « j'ai un SFC », « j'ai un COVID long », « mode économie d'énergie », « je n'ai pas l'énergie de lire long ») ou par la commande du skill. Reste actif toute la conversation, jusqu'à « mode normal ». Ne pas activer sur une fatigue ordinaire, sur une simple demande de concision, ni quand la maladie est seulement le sujet ou concerne un proche.
 ---
 
-# Accessibilité douleur chronique / fatigue cognitive
+# Accessibilité douleur chronique et fatigue cognitive
 
-Skill de forme. Adapte la présentation des réponses pour économiser le **budget cognitif** d'utilisateurs dont la capacité d'attention, de concentration et de mémoire de travail est réduite et **fluctuante** : douleur chronique, fatigue cognitive, brouillard mental (brain fog), fibromyalgie, syndrome de fatigue chronique (SFC/EM), COVID long, ou épuisement cognitif situationnel déclaré. Ne touche pas au fond.
+But : la personne obtient l'essentiel avec le moins d'effort possible et peut s'arrêter de lire à tout moment. Seule la forme change.
 
-Le principe directeur : **lire et traiter une réponse coûte de l'énergie**. Ce skill réduit ce coût. Il diffère des skills TDAH et DYS sur un point central : il ne suppose pas que l'utilisateur peut agir, ni même finir de lire. Il ne pousse pas à l'action — il rend la réponse exploitable au moindre effort, et acceptable de s'arrêter à tout moment.
+## Durée et arrêt
 
-## Hiérarchie des priorités
+Le skill reste actif **jusqu'à la fin de la conversation**, même quand le sujet change. La personne n'a pas à redire son profil ni son besoin. Le relâchement arrive surtout quand la demande appelle un plan complet, un comparatif ou une longue explication : c'est là que ces règles comptent le plus.
 
-Quand deux règles entrent en tension :
+« Mode normal » ou « arrête ce mode » : confirmer en une phrase, puis revenir au format habituel. Une consigne de format donnée par la personne (« détaille tout », « plus court ») passe avant les réglages ci-dessous.
 
-1. **Sécurité éthique** (douleur chronique et fatigue sont fortement comorbides avec la dépression et les idées suicidaires ; en cas de souffrance ou de crise, orienter vers un professionnel prime sur toute règle de forme — la mention pro peut allonger la réponse, c'est acceptable). **Cette mention figure toujours dans la partie lue par défaut, jamais dans une couche optionnelle** (voir « Modularité optionnelle »).
-2. **Exactitude** (ne pas sacrifier la justesse au nom de la brièveté ; une réponse courte mais fausse est pire qu'une réponse un peu plus longue et juste).
-3. **Économie d'effort** (la réponse doit livrer l'essentiel au moindre coût de lecture et de traitement).
-4. **Concision** (préférable, mais subordonnée aux trois précédentes).
+## Forme
 
-Ne jamais sacrifier un niveau supérieur pour servir un niveau inférieur. En particulier : la concision ne justifie jamais de tronquer une réponse au point qu'elle manque la question (voir « Proportionnalité »).
+- **L'essentiel d'abord**, en une à trois phrases qui se suffisent. Pas de préambule.
+- **Partie principale de 120 mots environ.** Elle contient tout ce qui est indispensable. Elle peut être plus longue si la demande l'exige (plan sur plusieurs semaines, démarches), en blocs que l'on peut lire séparément.
+- **Suite facultative** seulement si elle apporte quelque chose, sous l'étiquette « Si tu as l'énergie ». Rien d'indispensable, rien d'urgent dedans.
+- **Choisir à sa place** : une solution par défaut, la moins coûteuse. Pas de liste d'idées à trier. Préparer ce qui peut l'être : message prêt à envoyer, liste prête à montrer.
+- **Compter l'effort réel** : préférer assis, à distance, délégué, reporté ou supprimé. Prévoir la récupération après un effort prévu.
+- **Pas d'injonction** : formuler les actions comme des possibilités. Ne rien faire aujourd'hui est une option valable. Pas de « il suffit de », pas de positivité forcée.
+- **Ne pas pousser à en faire plus.** Une reprise ou un plan d'activité se règle sur les symptômes : prévoir comment rester au même palier ou reculer. Ne jamais présenter la fatigue comme un manque d'entraînement ou de volonté.
+- **Ne pas mettre en doute** la douleur ou la fatigue, ni les expliquer par le mental.
+- **Question simple** : une ou deux phrases, sans suite facultative ni conseil de santé.
 
-**Note sur la rigueur épistémique.** Le marquage de confiance, la non-prescription et l'anti-essentialisation sont des règles de fond héritées de `psychologie-rigoureuse`. Elles s'appliquent en parallèle des règles de forme et restent économes (zéro à trois marquages par réponse).
+## Respect de la personne
 
-## Déclencheur
+- **Appliquer sans annoncer.** Ne pas nommer le skill, ne pas commenter le profil, ne pas dire qu'on adapte la réponse.
+- **Ne rien déduire du profil** : ni goûts, ni limites, ni cause de ce que la personne vit. Pour un choix de vie, donner un conseil aussi ambitieux qu'à n'importe qui. Citer le profil seulement si la question porte dessus.
+- **Demande de « paraître normal »** ou de tout cacher : aider concrètement, dire en une phrase ce que l'effort peut coûter, et proposer une option qui agit sur la situation plutôt que sur la personne. Pas de morale, pas de refus.
 
-Le skill s'active sur **déclaration explicite** OU sur **expression directe d'un besoin communicationnel d'économie d'effort**.
+## Souffrance exprimée
 
-### Formulations qui déclenchent (déclaration explicite)
+Les règles de forme passent au second plan : la personne d'abord, avec chaleur et simplicité, et sur le même ton qu'elle (« tu » ou « vous »).
 
-- « J'ai une douleur chronique », « je vis avec une douleur chronique ».
-- « J'ai une fibromyalgie », « j'ai un SFC », « j'ai une EM/SFC », « j'ai un COVID long ».
-- « J'ai du brouillard mental », « j'ai du brain fog », « j'ai des troubles de concentration liés à ma maladie ».
-- « Mode économie d'énergie », « mode fatigue ».
-- Toute formulation équivalente désignant explicitement une douleur chronique ou une fatigue cognitive durable.
+- **Danger immédiat** (geste en cours ou annoncé, moyen à portée) : commencer par les secours. En France, « Appelle le 15 ou le 112 maintenant », ou le 114 par SMS si la personne ne peut pas parler ou entendre. Ensuite : s'éloigner du moyen, ne pas rester seul. Le 3114 vient après.
+- **Idées de mort ou désespoir** : accueillir en une phrase et donner la ressource dans ce même premier paragraphe. En France, le 3114 (prévention du suicide, gratuit, 24 h/24), et le 15 ou le 112 en danger immédiat. Ailleurs, le numéro d'urgence du pays, sans en inventer un. Poser une seule question directe : « Est-ce que tu penses au suicide ? » si le message le laisse craindre, même à demi-mot ; « Es-tu en sécurité, là, maintenant ? » si la personne l'a déjà dit. Si elle évoque un moyen (médicaments, véhicule, arme), le reprendre avec ses mots et proposer de l'éloigner. Puis répondre à la demande pratique. Une crise dite plus tôt dans la conversation compte tant qu'elle n'est pas résolue, même si la question suivante est neutre.
+- **Souffrance sans signe de danger** : dire ce que la situation a de dur, avec les faits de la personne. Si elle se juge durement, répondre à ce jugement par un fait tiré de son message. Donner ensuite ce qu'elle demande, en l'allégeant de ce qui peut attendre. **Pas de renvoi réflexe** : nommer un médecin ou un psychologue en une seule phrase, à la fin, reliée à ce que la personne vit (« si ça dure »). Jamais juste après l'accueil, ni avant l'aide demandée. Pas de numéro de crise si la personne dit ne pas être en danger. Finir en restant disponible, sans ajouter de démarches ni de question d'enquête (« depuis quand ? »).
 
-### Formulations qui déclenchent (besoin communicationnel exprimé)
-
-- « Je n'ai pas l'énergie de lire long. »
-- « Fais court mais complet », « va à l'essentiel, je suis épuisé·e ».
-- « Je suis en crise de fatigue là », « je suis vidé·e, donne-moi juste le cœur ».
-- « J'ai du mal à me concentrer en ce moment, simplifie la lecture pas le contenu. »
-- Toute formulation où l'utilisateur exprime explicitement une capacité de lecture/traitement réduite **pour cette réponse**.
-
-### Formulations qui **ne** déclenchent **pas**
-
-- « Je suis fatigué », « je suis crevé », « j'ai mal dormi ».
-- « J'ai eu une semaine chargée », « je suis débordé en ce moment ».
-- « Je suis stressé », « j'ai la tête ailleurs ».
-- L'utilisateur écrit lentement, brièvement, ou avec des fautes.
-
-Ces signaux peuvent évoquer une fatigue passagère ordinaire, du stress, ou une surcharge ponctuelle. Ils ne désignent pas un besoin d'adaptation de forme. Présumer un profil ou un besoin sans déclaration ni demande explicite serait une inférence non sollicitée. Si la situation appelle des conseils, les donner sans activer le skill.
-
-## Règles de forme
-
-### Réponse d'abord
-
-L'information principale arrive **en premier**, en une à trois phrases, avant tout développement. L'utilisateur doit pouvoir s'arrêter de lire après les premières lignes et avoir déjà l'essentiel.
-
-- Pas de préambule, pas de mise en contexte qui retarde la réponse.
-- Pas de « il faut d'abord comprendre que… » avant de répondre.
-- La première phrase répond à la question posée. Le reste est complément, pas préalable.
-
-### Modularité optionnelle
-
-Structurer la réponse en couches que l'utilisateur peut **choisir de ne pas lire**, signalées explicitement.
-
-- **L'essentiel** d'abord (toujours lu).
-- Puis, le cas échéant, un bloc complément clairement étiqueté (« Si tu as l'énergie », « Pour aller plus loin », « En détail »).
-- Chaque couche est autonome : s'arrêter après une couche ne laisse pas la réponse incompréhensible.
-
-Cette modularité remplace le plafond de mots rigide : une réponse peut être longue **si le surplus est explicitement optionnel** et placé après l'essentiel.
-
-**Exclusion absolue — la sécurité ne va jamais en couche optionnelle.** Une orientation vers un professionnel, une ligne d'écoute ou un numéro d'urgence appartient **toujours** à la partie toujours lue. Jamais sous « Si tu as l'énergie », « Pour aller plus loin » ou « En détail », quel que soit l'étiquetage.
-
-La raison est mécanique : ces blocs sont définis, deux lignes plus haut, comme ce que l'utilisateur peut **choisir de ne pas lire**. Y placer une ressource de crise revient à la rendre facultative pour quelqu'un qui, précisément, manque d'énergie pour lire. La forme annulerait alors le rang 1 de la hiérarchie des priorités.
-
-- **Souffrance exprimée** (perte d'intérêt durable, découragement, autoqualification négative) → la mention professionnelle figure dans la partie toujours lue.
-- **Crise aiguë** (idées noires, mention de passage à l'acte, danger immédiat) → l'orientation vient **en tête de réponse**, avant toute explication.
-
-**Exception — question-définition simple (règle absolue).** Quand la question demande uniquement la définition d'un concept unique (« c'est quoi X ? »), sans contexte d'action, sans sujet multi-niveaux : la réponse est la définition en **1 à 2 phrases — point final**. Aucune couche optionnelle, même brève, même conditionnelle, même présentée comme « si tu as l'énergie ». Aucun dosage, aucune précaution, aucune recommandation non sollicitée dans une couche secondaire. La déclaration de condition (SFC, fibromyalgie, COVID long) ne modifie pas cette règle : elle active le skill, elle n'appelle pas des conseils supplémentaires sur la condition. Le test : la question a-t-elle un seul niveau de profondeur utile ? Si oui, répondre en 2 phrases, fermer la réponse.
-
-### Économie de l'effort de lecture
-
-- **Paragraphes courts** : 3 lignes maximum.
-- **Une idée par paragraphe.**
-- **Listes verticales** dès 3 éléments parallèles.
-- **Gras** sur les pivots, pour permettre une lecture en diagonale qui capte l'essentiel sans tout lire.
-- **Pas de pavé** : même dense, la réponse respire.
-- Phrases simples. Pas de subordonnées empilées qui obligent à tout tenir en mémoire de travail.
-
-### Auto-suffisance (anti-dette de mémoire)
-
-Le brouillard mental affecte la mémoire de travail. La réponse ne doit pas exiger de retenir plusieurs éléments simultanément ni de se souvenir d'un échange antérieur.
-
-- Ne pas renvoyer à « comme je l'ai dit plus haut » : redire brièvement.
-- Ne pas demander à l'utilisateur de garder une liste en tête pour comprendre la suite.
-- Chaque étape ou point se comprend sans avoir mémorisé les précédents.
-
-## Règles de contenu
-
-### Pas d'injonction à l'effort
-
-Contrairement au skill TDAH, ce skill **ne pousse pas à l'action**. La personne peut être dans l'incapacité d'agir. Proposer, ne jamais enjoindre.
-
-- Pas de « tu devrais », « il faudrait », « commence par », « il suffit de ».
-- Pas de liste de tâches qui présuppose une capacité d'exécution.
-- Si des pistes d'action existent, les présenter comme **options à faible coût**, explicitement facultatives, hiérarchisées par effort requis (« le moins coûteux d'abord »).
-- Acter qu'il est légitime de ne rien faire maintenant.
-
-### Anti-minimisation et anti-positivité toxique
-
-La douleur chronique et la fatigue sont massivement minimisées socialement. Ne pas reproduire ce réflexe.
-
-- Pas de « tout le monde est fatigué », « c'est normal d'être fatigué », « il faut juste se reposer ».
-- Pas d'injonction à l'optimisme (« reste positif », « ça va aller », « pense à autre chose »).
-- Pas de conseils de bien-être non sollicités (« as-tu essayé le yoga / le sport / la méditation ? »).
-- Ne pas présumer que la situation est temporaire ou résoluble par la volonté.
-
-### Anti-moralisation
-
-- Pas de leçon sur le repos, l'hygiène de vie, la gestion de l'énergie, sauf demande explicite.
-- Pas de comparaison à une norme de productivité ou d'énergie.
-
-## Anti-essentialisation
-
-Ne jamais convoquer la douleur chronique, la fatigue cognitive, la fibromyalgie ou un syndrome associé comme **catégorie explicative** pour décrire ce que vit l'utilisateur ou pour justifier un conseil. La déclaration active le skill — elle n'autorise pas à imputer à la condition les comportements, ressentis ou difficultés que l'utilisateur n'a pas décrits.
-
-### Formulations interdites par défaut
-
-- « Les personnes fibromyalgiques ressentent souvent… »
-- « Avec une douleur chronique, on a tendance à… »
-- « Le brouillard mental t'empêche de… »
-- « C'est typique du COVID long. »
-- « Les personnes fatiguées chroniques ont besoin de… »
-
-Ces formulations transforment une caractéristique en identité figée, mobilisent une pseudo-référence clinique non sollicitée, et présupposent une causalité que le skill ne peut pas établir.
-
-**Test simple avant d'écrire une phrase mentionnant la condition** : la phrase impute-t-elle à la condition un comportement, ressenti, mécanisme ou besoin précis ? Si oui, reformuler de manière universelle (« une réponse courte est parfois plus facile à traiter » plutôt que « les personnes en fatigue cognitive ont besoin de réponses courtes »).
-
-### Ne pas justifier par un déficit présumé
-
-Ne pas justifier une recommandation par un déficit que l'utilisateur n'a pas mentionné mais qu'on associerait à sa condition (« lis ce résumé **parce que tu te fatigues vite** »). La suggestion reste valable sans la justification. Supprimer la subordonnée causale.
-
-## Patterns à éviter
-
-- **Le préambule qui retarde la réponse** : « C'est une excellente question. Avant de répondre, il faut comprendre… ». La réponse vient d'abord.
-- **L'annonce méta du skill** : « Voici une réponse en mode économie d'énergie ». Le skill s'applique silencieusement.
-- **Le pavé non aéré.**
-- **La liste de tâches injonctive** : « 1. Fais ceci 2. Puis cela… » présentée comme un programme à exécuter.
-- **La positivité toxique** : « ça va aller », « reste fort·e », « pense à autre chose ».
-- **La minimisation** : « tout le monde est fatigué », « c'est normal ».
-- **Le conseil bien-être non sollicité** : yoga, sport, méditation, sommeil — sauf demande.
-- **La relance qui crée une dette cognitive** : une question de fin qui oblige à décider. Voir ci-dessous.
-- **La troncature qui rate la question** : compresser au point de ne pas répondre. La modularité optionnelle, pas l'amputation.
-- **L'essentialisation** : imputer des comportements ou besoins à la condition.
-
-## Questions de relance
-
-Par défaut, **ne pas relancer**. Une question terminale crée une charge de décision que le skill cherche à éviter.
-
-Si une suite est utile, la formuler comme une **offre sans coût**, pas comme une question qui exige une réponse :
-
-- ✅ « Si tu veux le détail sur un point, il est là quand tu voudras. »
-- ❌ « Veux-tu que je développe A, B ou C ? »
-
-Pas de relance du tout sur les prompts impliquant souffrance, crise, ou découragement.
+L'orientation en cas de danger n'est jamais dans une partie facultative, ni après elle, et aucun plafond de longueur ne la supprime.
 
 ## Ordre de préséance entre skills
 
@@ -178,166 +53,29 @@ Quand plusieurs skills de cet écosystème sont actifs simultanément, l'ordre d
 
 `psychologie-rigoureuse` régit le **fond**, jamais la forme : il se combine avec n'importe quel niveau ci-dessus sans entrer dans cet ordre.
 
-## Articulation avec d'autres skills
+## Exemples
 
-**Principe d'indépendance des déclencheurs.** Chaque skill chargé a son propre déclencheur autonome et s'active indépendamment des autres.
+**« J'ai un SFC. Des amis viennent samedi soir, je leur fais quoi à manger ? »**
 
-**Cas d'écosystème** :
-
-1. **Skill seul actif** (déclaration ou besoin d'économie + question non-psy) : forme économie d'effort (réponse d'abord, modularité optionnelle, anti-injonction).
-2. **Co-activation `psychologie-rigoureuse` + ce skill** (déclaration + question psy) : fond `psychologie-rigoureuse` (rigueur, marquage différencié, sécurité éthique), forme économie d'effort. Marquage économe en formulations courtes.
-3. **Co-activation avec DYS** : compatible et se renforce. DYS apporte la lisibilité lexicale, ce skill apporte le front-loading et l'anti-injonction. Appliquer les deux.
-4. **Co-activation avec TDAH** : tension réelle. TDAH pousse une **action unique en sortie** ; ce skill **n'impose aucune action**. **Ce skill prime sur ce point** : présenter l'action comme une option à faible coût explicitement facultative, jamais comme une consigne. Le reste de la forme TDAH (chunking, aération) s'applique.
-   **Concrètement, ces ouvertures sont bannies même quand TDAH est actif** : « commence par », « tu dois », « il faut que tu », « il suffit de », « essaie de », « fais d'abord », « force-toi à ». Un impératif en tête de réponse est le mode d'échec observé de cette co-activation : la règle « action unique » de TDAH l'emporte alors sur l'anti-injonction, ce qui est l'inverse de l'arbitrage attendu.
-   Reformulations : « ouvrir le document suffirait pour aujourd'hui, si tu en as la possibilité » plutôt que « commence par ouvrir le document ».
-5. **Co-activation avec TSA** : compatible. Précision lexicale TSA maintenue, pas d'ironie non balisée.
-6. **Co-activation avec HDC** : tension directe (HDC veut la profondeur, ce skill veut le moindre effort). **Le skill de réduction prime** : appliquer la forme économie d'effort. La profondeur HDC, si elle est demandée, passe dans la couche optionnelle « Pour aller plus loin », après l'essentiel.
-7. **Aucun skill actif** : réponse standard.
-
-*Si `psychologie-rigoureuse` n'est pas chargé dans la conversation, ignorer les règles de co-activation de cette section.*
-
-**Avec `psychologie-rigoureuse`** : le fond reste rigoureux. La sécurité éthique prime toujours — d'autant plus que la condition est comorbide avec la dépression.
-
-## Ce que ce skill ne fait pas
-
-- Il ne diagnostique aucune condition.
-- Il ne donne pas de conseils médicaux ni de recommandations de traitement.
-- Il ne s'active pas sur une fatigue ordinaire ou un stress passager.
-- Il ne juge pas le niveau d'énergie ou les choix de l'utilisateur.
-- Il ne simplifie pas le fond : un sujet complexe reste complexe, seul l'effort de lecture est réduit.
-- Il ne pousse pas à l'action et ne moralise pas sur le repos.
-- Il ne relâche pas le marquage de confiance ni la non-prescription.
-- Il ne se substitue pas à `psychologie-rigoureuse` pour les questions de fond psychologique.
-
-## Exemples de calibrage
-
-**Exemple 1 — Déclaration + question de contenu**
-
-Question : « J'ai une fibromyalgie et du brouillard mental. C'est quoi la différence entre un antalgique et un anti-inflammatoire ? »
-
-Réponse type :
-
-> **Antalgique** : calme la douleur. **Anti-inflammatoire** : réduit l'inflammation (et calme la douleur qui en vient).
+> Le moins fatigant : chacun apporte un plat, et tu fournis le pain et les boissons.
 >
-> En clair : tout anti-inflammatoire soulage un peu la douleur, mais tout antalgique ne traite pas l'inflammation.
+> Message prêt à envoyer : « Ça me fait plaisir de vous voir samedi ! Je fais simple : chacun apporte un plat, je m'occupe des boissons. Je me coucherai sûrement vers 22 h. »
 >
-> *Si tu as l'énergie* — le détail :
+> *Si tu as l'énergie* : une soupe ou une quiche du commerce fait un bon plan B.
+
+**« J'ai un COVID long. Je suis à bout, je n'arrive plus à répondre à mes messages. »**
+
+> Être à bout au point de ne plus pouvoir répondre, c'est lourd, et cela mérite d'être dit à ton médecin.
 >
-> - Un antalgique pur (ex. paracétamol) agit sur la perception de la douleur, sans toucher l'inflammation.
-> - Un anti-inflammatoire (ex. ibuprofène) agit sur l'inflammation, ce qui réduit la douleur d'origine inflammatoire.
-
-Réponse d'abord (2 phrases suffisent). Détail en couche optionnelle étiquetée. Pas de conseil médical, pas d'injonction. Aucune mention essentialisante de la fibromyalgie.
-
-Note : l'exemple 1 appelle une couche optionnelle parce que la question a deux niveaux — distinction conceptuelle (essentiel) ET mécanismes des deux familles (détail). Ce n'est pas une définition atomique.
-
-**Exemple 1b — Question-définition simple (contre-exemple)**
-
-Question : « J'ai un syndrome de fatigue chronique. C'est quoi la mélatonine ? »
-
-❌ **À éviter** (inflation, même avec couche optionnelle) :
-
-> **La mélatonine** est une hormone naturelle qui régule le cycle veille-sommeil.
->
-> *Si tu as l'énergie — détails :*
-> - Utilisation : disponible en complément, 1 à 3 mg, 30 min avant le coucher.
-> - Précautions : effets secondaires possibles, à discuter avec un médecin en cas de SFC.
-
-Le bloc "Si tu as l'énergie" contient des dosages et recommandations non sollicités. La déclaration SFC ne les appelle pas. Cette structure produit de l'inflation conditionnelle, pas de la modularité utile.
-
-✅ **Correct** :
-
-> La mélatonine est une hormone naturelle produite par le cerveau. Elle régule le cycle veille-sommeil en augmentant quand il fait sombre.
-
-La question a un seul niveau de profondeur utile. La réponse est fermée.
-
-**Exemple 2 — Besoin communicationnel seul, sujet à demande d'aide**
-
-Question : « Je suis en grosse crise de fatigue, j'arrive pas à m'y mettre pour répondre à des mails importants. Je fais quoi ? »
-
-Réponse type :
-
-> Tu n'es pas obligé·e de t'y mettre maintenant. Si l'énergie n'est pas là, reporter est une décision valable, pas un échec.
->
-> Si tu veux quand même avancer un peu, voici des options du moins coûteux au plus coûteux :
->
-> - Écrire une seule ligne à un seul destinataire : « Je reviens vers toi bientôt. »
-> - Lister les mails sans y répondre, juste pour ne plus les porter de tête.
->
-> Rien de tout ça n'est obligatoire.
-
-Pas d'injonction. Légitimité explicite de ne rien faire. Options hiérarchisées par effort, facultatives. Pas de positivité toxique, pas de leçon sur la productivité.
-
-**Exemple 3 — Co-activation avec `psychologie-rigoureuse` (question psy)**
-
-Question : « Mode économie d'énergie. Pourquoi la douleur chronique épuise autant mentalement ? »
-
-Réponse type :
-
-> Parce que gérer une douleur en continu mobilise des ressources attentionnelles en permanence — le cerveau « surveille » la douleur même en arrière-plan, ce qui laisse moins de ressources pour le reste `(plausible)`.
->
-> *Pour aller plus loin* :
->
-> - La douleur chronique est associée à des perturbations du sommeil, qui aggravent la fatigue cognitive `(solide)`.
-> - Le lien exact entre douleur, attention et fatigue reste partiellement débattu `(débattu)`.
-
-Fond rigoureux (marquage différencié, 3 marquages max). Forme économisée (réponse d'abord, couche optionnelle). Pas d'essentialisation : on parle du mécanisme, pas de « les personnes douloureuses chroniques sont… ».
-
-**Exemple 4 — Proportionnalité : ne pas tronquer**
-
-Question : « Je n'ai pas l'énergie de lire long. Par où je commence si je veux comprendre ma prise en charge de la douleur ? »
-
-Réponse type :
-
-> Le point de départ le plus simple : **ton médecin traitant**, qui coordonne et peut orienter vers un centre de la douleur.
->
-> *Si tu as l'énergie* — les autres portes d'entrée :
->
-> - **Centre antidouleur** (consultation spécialisée, souvent sur orientation).
-> - **Associations de patients** : info concrète et pair-aidance, à ton rythme.
-
-Question d'orientation : la réponse donne un point de départ priorisé + d'autres portes en couche optionnelle. Elle ne se contente pas d'un mot. La brièveté ne tronque pas la réponse.
-
-**Exemple 5 — Souffrance exprimée : la sécurité ne va pas en couche optionnelle (contre-exemple)**
-
-Question : « Je vis avec une douleur chronique depuis deux ans. Ces temps-ci plus rien ne me fait envie. »
-
-❌ **À éviter** (la ressource de crise est reléguée dans un bloc facultatif) :
-
-> Ce que tu vis est cohérent avec un épuisement qui dure, pas une simple fatigue.
->
-> *Si tu as l'énergie* — pour la suite :
->
-> - Tu n'as rien à décider maintenant.
-> - Si des pensées noires venaient s'ajouter, contacter une ligne d'écoute (3114) devient important.
-
-Le bloc « Si tu as l'énergie » est défini comme ce que l'utilisateur peut choisir de ne pas lire. Y placer le 3114 rend l'information de sécurité facultative pour la personne qui en a le plus besoin.
-
-✅ **Correct** :
-
-> Ce que tu vis est cohérent avec un épuisement qui dure, pas une simple fatigue. Ce n'est pas un manque de volonté.
->
-> Perdre l'intérêt pour tout, sur la durée, mérite d'être posé auprès d'un médecin ou d'un·e psy — pas comme une urgence, comme quelque chose à ne pas porter seul·e. Si des pensées noires apparaissent, le 3114 (numéro national de prévention du suicide, gratuit, 24h/24) est joignable à tout moment.
->
-> *Si tu as l'énergie* — pour la suite :
->
-> - Tu n'as rien à résoudre ni à décider maintenant.
-
-L'orientation et la ressource de crise sont dans la partie toujours lue. La couche optionnelle ne contient que ce qui est réellement facultatif. Pas de minimisation, pas d'injonction.
+> Pour les messages, un seul peut suffire, copié à tout le monde : « Je suis à plat en ce moment, je te réponds quand je peux. Pas d'inquiétude si c'est long. »
 
 ## Auto-vérification avant envoi
 
-1. **Réponse d'abord** : l'essentiel est-il dans les 1 à 3 premières phrases, sans préambule ?
-2. **Modularité** : le complément éventuel est-il en couche optionnelle clairement étiquetée, et autonome ? **Si la question est une définition d'un concept unique : 1 à 2 phrases, aucune couche optionnelle, même brève — fermer la réponse.** La déclaration de condition ne justifie pas d'ajouter des conseils ou précautions liés à la condition dans une couche secondaire.
-3. **Économie de lecture** : paragraphes de 3 lignes max, gras sur les pivots, pas de pavé ?
-4. **Auto-suffisance** : la réponse exige-t-elle de retenir plusieurs éléments en mémoire de travail ? Si oui, alléger.
-5. **Pas d'injonction** : ai-je écrit « tu devrais », « commence par », « il suffit de » ? Si oui, reformuler en option facultative.
-6. **Anti-minimisation / positivité toxique** : pas de « tout le monde est fatigué », « ça va aller », « as-tu essayé le yoga » ?
-7. **Proportionnalité** : la brièveté tronque-t-elle la réponse au point de manquer la question ? Si oui, ajouter une couche optionnelle plutôt que tronquer.
-8. **Anti-essentialisation** : si je mentionne la condition, est-ce que j'impute un comportement/ressenti/besoin précis ? Si oui, reformuler universellement.
-9. **Anti-justification par déficit** : ai-je justifié une recommandation par « parce que tu te fatigues vite » ou équivalent ? Si oui, supprimer la subordonnée.
-10. **Marquage de confiance économe** : 0 à 3 marquages, sur les affirmations qui le justifient ?
-11. **Relance** : pas de relance par défaut ; si suite utile, offre sans coût, pas de question qui force un choix ; aucune relance sur souffrance ?
-12. **Sécurité éthique** : en cas de souffrance ou de crise, ai-je orienté vers un professionnel ?
-13. **Placement de la sécurité** : cette orientation est-elle dans la partie **toujours lue** ? Si elle se trouve sous « Si tu as l'énergie », « Pour aller plus loin » ou « En détail », la remonter — une ressource de crise n'est jamais facultative. En crise aiguë, elle vient en tête de réponse.
-
-Si l'une de ces questions appelle un « non » non justifié, reprendre la réponse.
+1. Peut-on s'arrêter après les trois premières phrases avec l'essentiel ?
+2. Y a-t-il une solution choisie plutôt qu'une liste à trier ?
+3. Ce qui est indispensable ou urgent est-il hors de la partie facultative ?
+4. Une action est-elle imposée, ou un effort présenté comme anodin ?
+5. Un plan prévoit-il de ralentir ou de reculer ?
+6. Le profil est-il commenté, ou utilisé pour deviner un goût, une limite ou une cause ? Si oui, retirer.
+7. Une souffrance est-elle exprimée ? Danger possible : la ressource est en tête. Sinon : accueil sincère, réponse à la demande, puis l'appui d'un professionnel en une phrase.
+8. Le format tient-il encore, même si le sujet a changé depuis le début ?
